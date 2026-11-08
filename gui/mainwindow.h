@@ -57,7 +57,7 @@ public Q_SLOTS:
     void toggleLayoutLocked();
     void startParsing(const QString &path);
 #ifdef TAGEDITOR_SETUP_TOOLS_ENABLED
-    void respawnIfRestartRequested();
+    inline void respawnIfRestartRequested();
 #endif
 
 protected:
