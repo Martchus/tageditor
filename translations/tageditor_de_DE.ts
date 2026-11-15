@@ -6,12 +6,12 @@
     <message>
         <location filename="../gui/attachmentsmodel.cpp" line="25"/>
         <source>n/a</source>
-        <translation type="unfinished"></translation>
+        <translation>nicht verfügbar</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsmodel.cpp" line="28"/>
         <source>currently attached</source>
-        <translation type="unfinished"></translation>
+        <translation>derzeit angehängt</translation>
     </message>
 </context>
 <context>
@@ -19,12 +19,12 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="438"/>
         <source>hide</source>
-        <translation type="unfinished"></translation>
+        <translation>ausblenden</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="519"/>
         <source>Track</source>
-        <translation type="unfinished"></translation>
+        <translation>Track</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="521"/>
@@ -32,91 +32,91 @@
         <location filename="../misc/htmlinfo.cpp" line="699"/>
         <location filename="../misc/htmlinfo.cpp" line="740"/>
         <source>ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="522"/>
         <source>The unique number used to identify the track in the container file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die eindeutige Nummer, die zur Identifizierung des Tracks in der Containerdatei verwendet wird.</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="526"/>
         <source>Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Nummer</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="527"/>
         <source>The index of the track in the container file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Index des Tracks in der Containerdatei.</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="530"/>
         <location filename="../misc/htmlinfo.cpp" line="679"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Name</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="532"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Typ</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="534"/>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Format</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="535"/>
         <source>The unabbreviated name of the track&apos;s format.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der vollständige Name des Spurformats.</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="537"/>
         <source>Abbreviation</source>
-        <translation type="unfinished"></translation>
+        <translation>Abkürzung</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="538"/>
         <source>The abbreviated name of the track&apos;s format.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Kurzname des Spurformats.</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="544"/>
         <source>Level</source>
-        <translation type="unfinished"></translation>
+        <translation>Ebene</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="545"/>
         <location filename="../misc/htmlinfo.cpp" line="550"/>
         <source>The version/level of the track&apos;s format.</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="549"/>
         <location filename="../misc/htmlinfo.cpp" line="945"/>
         <location filename="../misc/htmlinfo.cpp" line="998"/>
         <source>Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Version</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="555"/>
         <source>Extension</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="555"/>
         <source>Used format extensions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwendete Format-Erweiterungen.</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="559"/>
         <source>Format/codec ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Format/Codec-ID</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="560"/>
         <source>The raw format/codec identifier extracted from the container.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die aus dem Container extrahierte rohe Format-/Codec-Kennung.</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="563"/>
@@ -124,228 +124,228 @@
         <location filename="../misc/htmlinfo.cpp" line="905"/>
         <location filename="../misc/htmlinfo.cpp" line="1003"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Größe</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="566"/>
         <location filename="../misc/htmlinfo.cpp" line="908"/>
         <source>Duration</source>
-        <translation type="unfinished"></translation>
+        <translation>Dauer</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="571"/>
         <source>Avg. bitrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Durchschn. Bitrate</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="574"/>
         <source>Maximum bitrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Maximale Bitrate</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="577"/>
         <source>Creation time</source>
-        <translation type="unfinished"></translation>
+        <translation>Erstellungszeit</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="581"/>
         <source>Modification time</source>
-        <translation type="unfinished"></translation>
+        <translation>Änderungszeitpunkt</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="585"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Sprache</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="588"/>
         <source>Compressor name</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompressorname</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="592"/>
         <location filename="../misc/htmlinfo.cpp" line="596"/>
         <source>Sampling frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Abtastfrequenz</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="601"/>
         <source>Frame count</source>
-        <translation type="unfinished"></translation>
+        <translation>Frame-Anzahl</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="602"/>
         <source>Sample count</source>
-        <translation type="unfinished"></translation>
+        <translation>Probeanzahl</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="606"/>
         <source>Bits per sample</source>
-        <translation type="unfinished"></translation>
+        <translation>Bits pro Sample</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="609"/>
         <source>Quality</source>
-        <translation type="unfinished"></translation>
+        <translation>Qualität</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="612"/>
         <source>Pixel size</source>
-        <translation type="unfinished"></translation>
+        <translation>Pixelgröße</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="615"/>
         <source>Display size</source>
-        <translation type="unfinished"></translation>
+        <translation>Displaygröße</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="618"/>
         <source>Pixel Aspect Ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Pixel-Seitenverhältnis</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="621"/>
         <source>Cropping</source>
-        <translation type="unfinished"></translation>
+        <translation>Zuschneiden</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="624"/>
         <source>Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Auflösung</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="628"/>
         <location filename="../misc/htmlinfo.cpp" line="631"/>
         <source>Channel config</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanal-Konfiguration</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="629"/>
         <location filename="../misc/htmlinfo.cpp" line="632"/>
         <source>Channel configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanalkonfiguration</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="635"/>
         <source>Channel count</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanalanzahl</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="638"/>
         <source>Bit depth</source>
-        <translation type="unfinished"></translation>
+        <translation>Bit-Tiefe</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="641"/>
         <source>Frames per second</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilder pro Sekunde</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="644"/>
         <source>Chroma format</source>
-        <translation type="unfinished"></translation>
+        <translation>Chromaformat</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="648"/>
         <source>interlaced</source>
-        <translation type="unfinished"></translation>
+        <translation>interlaced</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="651"/>
         <location filename="../misc/htmlinfo.cpp" line="716"/>
         <source>disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>deaktiviert</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="654"/>
         <location filename="../misc/htmlinfo.cpp" line="747"/>
         <source>default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="657"/>
         <source>forced</source>
-        <translation type="unfinished"></translation>
+        <translation>erzwungen</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="660"/>
         <source>has lacing</source>
-        <translation type="unfinished"></translation>
+        <translation>hat Schnürung</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="663"/>
         <source>encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>verschlüsselt</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="666"/>
         <location filename="../misc/htmlinfo.cpp" line="719"/>
         <location filename="../misc/htmlinfo.cpp" line="753"/>
         <source>Labeled as</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschriftet als</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="674"/>
         <source>Attachment</source>
-        <translation type="unfinished"></translation>
+        <translation>Anhang</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="686"/>
         <location filename="../misc/htmlinfo.cpp" line="913"/>
         <source>Mime-type</source>
-        <translation type="unfinished"></translation>
+        <translation>MIME-Typ</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="689"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschreibung</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="697"/>
         <source>Chapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="702"/>
         <source>Name (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Name (%1)</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="706"/>
         <source>Start time</source>
-        <translation type="unfinished"></translation>
+        <translation>Startzeit</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="709"/>
         <source>End time</source>
-        <translation type="unfinished"></translation>
+        <translation>Endzeit</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="713"/>
         <location filename="../misc/htmlinfo.cpp" line="744"/>
         <source>hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>versteckt</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="726"/>
         <location filename="../misc/htmlinfo.cpp" line="1015"/>
         <source>Tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>Spuren</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="738"/>
         <source>Edition</source>
-        <translation type="unfinished"></translation>
+        <translation>Edition</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="750"/>
         <source>ordered</source>
-        <translation type="unfinished"></translation>
+        <translation>bestellt</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="755"/>
         <source>Chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message numerus="yes">
         <location filename="../misc/htmlinfo.cpp" line="756"/>
@@ -358,22 +358,22 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="793"/>
         <source>, size: </source>
-        <translation type="unfinished"></translation>
+        <translation>, Größe:</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="815"/>
         <source>section has not been analyzed</source>
-        <translation type="unfinished"></translation>
+        <translation>Abschnitt wurde noch nicht analysiert</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="841"/>
         <source>Notifications (reparsing after saving)</source>
-        <translation type="unfinished"></translation>
+        <translation>Benachrichtigungen (Neuanalyse nach dem Speichern)</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="842"/>
         <source>Notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>Benachrichtigungen</translation>
     </message>
     <message numerus="yes">
         <location filename="../misc/htmlinfo.cpp" line="844"/>
@@ -386,42 +386,42 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="846"/>
         <source>show notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>Benachrichtigungen anzeigen</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="852"/>
         <source>Context</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontext</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="852"/>
         <source>Message</source>
-        <translation type="unfinished"></translation>
+        <translation>Nachricht</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="853"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeit</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="881"/>
         <source>Info for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Info für %1</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="904"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="909"/>
         <source>Overall avg. bitrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Ø-Bitrate insgesamt</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="915"/>
         <source>Container</source>
-        <translation type="unfinished"></translation>
+        <translation>Container</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="925"/>
@@ -431,67 +431,67 @@
         <location filename="../misc/htmlinfo.cpp" line="1073"/>
         <location filename="../misc/htmlinfo.cpp" line="1092"/>
         <source>show details</source>
-        <translation type="unfinished"></translation>
+        <translation>Details anzeigen</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="938"/>
         <source>Title (segment %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Titel (Segment %1)</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="941"/>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>Titel</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="948"/>
         <source>Read version</source>
-        <translation type="unfinished"></translation>
+        <translation>Version lesen</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="951"/>
         <source>Document type</source>
-        <translation type="unfinished"></translation>
+        <translation>Dokumenttyp</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="954"/>
         <source>Document version</source>
-        <translation type="unfinished"></translation>
+        <translation>Dokumentversion</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="958"/>
         <source>Document read version</source>
-        <translation type="unfinished"></translation>
+        <translation>Gelesene Dokumentversion</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="964"/>
         <source>Muxing application</source>
-        <translation type="unfinished"></translation>
+        <translation>Muxing-Anwendung</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="967"/>
         <source>Writing application</source>
-        <translation type="unfinished"></translation>
+        <translation>Anwendung wird geschrieben</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="971"/>
         <source>Padding size</source>
-        <translation type="unfinished"></translation>
+        <translation>Größe des Innenabstands</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="960"/>
         <source>Tag position</source>
-        <translation type="unfinished"></translation>
+        <translation>Tagposition</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="961"/>
         <source>Index position</source>
-        <translation type="unfinished"></translation>
+        <translation>Indexposition</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="985"/>
         <source>Tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Tags</translation>
     </message>
     <message numerus="yes">
         <location filename="../misc/htmlinfo.cpp" line="987"/>
@@ -504,12 +504,12 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1001"/>
         <source>Target level</source>
-        <translation type="unfinished"></translation>
+        <translation>Zielniveau</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1004"/>
         <source>Field count</source>
-        <translation type="unfinished"></translation>
+        <translation>Feldanzahl</translation>
     </message>
     <message numerus="yes">
         <location filename="../misc/htmlinfo.cpp" line="1017"/>
@@ -522,7 +522,7 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1043"/>
         <source>Attachments</source>
-        <translation type="unfinished"></translation>
+        <translation>Anhänge</translation>
     </message>
     <message numerus="yes">
         <location filename="../misc/htmlinfo.cpp" line="1045"/>
@@ -535,7 +535,7 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1068"/>
         <source>Editions/chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Editionen/Kapitel</translation>
     </message>
     <message numerus="yes">
         <location filename="../misc/htmlinfo.cpp" line="1070"/>
@@ -548,7 +548,7 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1088"/>
         <source>chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message numerus="yes">
         <location filename="../misc/htmlinfo.cpp" line="1090"/>
@@ -561,22 +561,22 @@
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1112"/>
         <source>Structure</source>
-        <translation type="unfinished"></translation>
+        <translation>Struktur</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1119"/>
         <source>expand all</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle erweitern</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1124"/>
         <source>collapse all</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle einklappen</translation>
     </message>
     <message>
         <location filename="../misc/htmlinfo.cpp" line="1130"/>
         <source>hex</source>
-        <translation type="unfinished"></translation>
+        <translation>Hex</translation>
     </message>
 </context>
 <context>
@@ -584,62 +584,62 @@
     <message>
         <location filename="../gui/attachmentsedit.ui" line="6"/>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Formular</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.ui" line="15"/>
         <source>Add file</source>
-        <translation type="unfinished"></translation>
+        <translation>Datei hinzufügen</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.ui" line="29"/>
         <source>Extract selected file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausgewählte Datei extrahieren</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.ui" line="49"/>
         <source>Restore attachments</source>
-        <translation type="unfinished"></translation>
+        <translation>Anhänge wiederherstellen</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.ui" line="60"/>
         <source>Clear attachments</source>
-        <translation type="unfinished"></translation>
+        <translation>Anhänge entfernen</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.cpp" line="111"/>
         <source>Select a file to attach</source>
-        <translation type="unfinished"></translation>
+        <translation>Wählen Sie eine Datei zum Anhängen</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.cpp" line="117"/>
         <source>The file couldn&apos;t be added because the attachments of the file could not be parsed successfully.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Datei konnte nicht hinzugefügt werden, da die Anhänge der Datei nicht erfolgreich analysiert werden konnten.</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.cpp" line="120"/>
         <source>The file couldn&apos;t be added because an IO error occurred: </source>
-        <translation type="unfinished"></translation>
+        <translation>Die Datei konnte nicht hinzugefügt werden, da ein E/A-Fehler aufgetreten ist:</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.cpp" line="131"/>
         <source>Select where to store the extracted file</source>
-        <translation type="unfinished"></translation>
+        <translation>Wählen Sie den Speicherort für die extrahierte Datei</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.cpp" line="145"/>
         <source>An IO error occurred when extracting the attached file: </source>
-        <translation type="unfinished"></translation>
+        <translation>Ein IO-Fehler ist beim Extrahieren der angehängten Datei aufgetreten:</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.cpp" line="153"/>
         <source>There must be exactly one attachment selected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Es muss genau ein Anhang ausgewählt sein.</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsedit.cpp" line="163"/>
         <source>currently attached</source>
-        <translation type="unfinished"></translation>
+        <translation>derzeit angehängt</translation>
     </message>
 </context>
 <context>
@@ -647,27 +647,27 @@
     <message>
         <location filename="../gui/attachmentsmodel.cpp" line="213"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Name</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsmodel.cpp" line="215"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschreibung</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsmodel.cpp" line="217"/>
         <source>MIME-type</source>
-        <translation type="unfinished"></translation>
+        <translation>MIME-Typ</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsmodel.cpp" line="219"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Größe</translation>
     </message>
     <message>
         <location filename="../gui/attachmentsmodel.cpp" line="221"/>
         <source>Location</source>
-        <translation type="unfinished"></translation>
+        <translation>Standort</translation>
     </message>
 </context>
 <context>
@@ -675,27 +675,27 @@
     <message>
         <location filename="../gui/dbquerywidget.ui" line="101"/>
         <source>Searches for meta data matching the specified &quot;Search criteria&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Sucht nach Metadaten, die den angegebenen &quot;Suchkriterien&quot; entsprechen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="104"/>
         <source>Search</source>
-        <translation type="unfinished"></translation>
+        <translation>Suche</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="127"/>
         <source>Use row</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeile verwenden</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="143"/>
         <source>Search &amp;criteria</source>
-        <translation type="unfinished"></translation>
+        <translation>Suchen &amp;Kriterien</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="167"/>
         <source>Song</source>
-        <translation type="unfinished"></translation>
+        <translation>Lied</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="185"/>
@@ -703,27 +703,27 @@
         <location filename="../gui/dbquerywidget.ui" line="208"/>
         <location filename="../gui/dbquerywidget.ui" line="222"/>
         <source>?</source>
-        <translation type="unfinished"></translation>
+        <translation>?</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="201"/>
         <source>Album</source>
-        <translation type="unfinished"></translation>
+        <translation>Album</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="215"/>
         <source>Artist</source>
-        <translation type="unfinished"></translation>
+        <translation>Künstler</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="248"/>
         <source>Fields to be used</source>
-        <translation type="unfinished"></translation>
+        <translation>Zu verwendende Felder</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="324"/>
         <source>Override existing values</source>
-        <translation type="unfinished"></translation>
+        <translation>Vorhandene Werte überschreiben</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="334"/>
@@ -738,123 +738,123 @@
     <message>
         <location filename="../gui/dbquerywidget.ui" line="337"/>
         <source>Insert automatically</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatisch einfügen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="91"/>
         <source>Aborts the current query</source>
-        <translation type="unfinished"></translation>
+        <translation>Bricht die aktuelle Abfrage ab</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="6"/>
         <source>Metadata search</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadaten-Suche</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="94"/>
         <source>Abort</source>
-        <translation type="unfinished"></translation>
+        <translation>Abbrechen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.ui" line="124"/>
         <source>Inserts values of &quot;Fields to be used&quot; from the selected result into the current tag but does not save anything</source>
-        <translation type="unfinished"></translation>
+        <translation>Fügt die Werte von &quot;Fields to be used&quot; aus dem ausgewählten Ergebnis in das aktuelle Tag ein, speichert jedoch nichts.</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="62"/>
         <source>Search hasn&apos;t been started</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Suche wurde noch nicht gestartet.</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="63"/>
         <source>MusicBrainz/LyricsWikia notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>MusicBrainz/LyricsWikia-Benachrichtigungen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="84"/>
         <source>New search</source>
-        <translation type="unfinished"></translation>
+        <translation>Neue Suche</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="86"/>
         <source>Query MusicBrainz</source>
-        <translation type="unfinished"></translation>
+        <translation>MusicBrainz abfragen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="91"/>
         <source>Query LyricsWikia</source>
-        <translation type="unfinished"></translation>
+        <translation>LyricsWikia abfragen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="95"/>
         <source>Query makeitpersonal</source>
-        <translation type="unfinished"></translation>
+        <translation>Abfrage makeitpersonal</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="100"/>
         <source>Query Tekstowo</source>
-        <translation type="unfinished"></translation>
+        <translation>Textabfrage</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="105"/>
         <source>Use present data as search criteria</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuelle Daten als Suchkriterien verwenden</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="109"/>
         <source>Start new query automatically when inserting search criteria</source>
-        <translation type="unfinished"></translation>
+        <translation>Neue Abfrage automatisch starten, wenn Suchkriterien eingefügt werden</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="112"/>
         <source>Clear search criteria</source>
-        <translation type="unfinished"></translation>
+        <translation>Suchkriterien löschen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="188"/>
         <source>Insufficient search criteria supplied - at least title, album or artist must be specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Unzureichende Suchkriterien angegeben - mindestens Titel, Album oder Künstler muss angegeben werden</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="198"/>
         <source>Retrieving meta data from MusicBrainz ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadaten von MusicBrainz werden abgerufen ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="212"/>
         <source>Insufficient search criteria supplied - artist is mandatory</source>
-        <translation type="unfinished"></translation>
+        <translation>Unzureichende Suchkriterien angegeben – Künstler ist erforderlich</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="222"/>
         <source>Retrieving meta data from LyricsWikia ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadaten von LyricsWikia werden abgerufen ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="236"/>
         <location filename="../gui/dbquerywidget.cpp" line="260"/>
         <source>Insufficient search criteria supplied - artist and title are mandatory</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht genügend Suchkriterien angegeben - Künstler und Titel sind erforderlich</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="246"/>
         <source>Retrieving lyrics from makeitpersonal ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Songtexte von makeitpersonal werden abgerufen ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="270"/>
         <source>Retrieving lyrics from Tekstowo ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Songtexte von Tekstowo werden abgerufen ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="293"/>
         <source>Aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Abgebrochen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="308"/>
         <source>No results available</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine Ergebnisse verfügbar</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/dbquerywidget.cpp" line="311"/>
@@ -867,77 +867,77 @@
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="467"/>
         <source>Inserted search result row %1 (with title &quot;%2&quot;, album &quot;%3&quot; and artist &quot;%4&quot;).</source>
-        <translation type="unfinished"></translation>
+        <translation>Suchergebniszeile %1 eingefügt (mit Titel &quot;%2&quot;, Album &quot;%3&quot; und Künstler &quot;%4&quot;).</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="530"/>
         <source>Retrieving cover art to be applied ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover wird abgerufen, um angewendet zu werden ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="553"/>
         <source>Retrieving lyrics to be applied ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Songtexte werden abgerufen ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="583"/>
         <source>Use selected row</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausgewählte Zeile verwenden</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="588"/>
         <source>Copy value</source>
-        <translation type="unfinished"></translation>
+        <translation>Wert kopieren</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="591"/>
         <source>Refresh results</source>
-        <translation type="unfinished"></translation>
+        <translation>Ergebnisse aktualisieren</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="595"/>
         <source>Show cover</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover anzeigen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="597"/>
         <source>Show lyrics</source>
-        <translation type="unfinished"></translation>
+        <translation>Texte anzeigen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="599"/>
         <source>Show in browser</source>
-        <translation type="unfinished"></translation>
+        <translation>Im Browser anzeigen</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="650"/>
         <source>Retrieving cover art ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover wird abgerufen ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="674"/>
         <source>Retrieving lyrics ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Songtexte werden abgerufen ...</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="687"/>
         <source>No web URL available</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine Web-URL verfügbar</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="691"/>
         <source>Unable to open URL: </source>
-        <translation type="unfinished"></translation>
+        <translation>URL konnte nicht geöffnet werden:</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="699"/>
         <source>Cover - %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover - %1</translation>
     </message>
     <message>
         <location filename="../gui/dbquerywidget.cpp" line="724"/>
         <source>Lyrics - %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Texte - %1</translation>
     </message>
 </context>
 <context>
@@ -945,22 +945,22 @@
     <message>
         <location filename="../gui/notificationmodel.cpp" line="31"/>
         <source>Context</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontext</translation>
     </message>
     <message>
         <location filename="../gui/notificationmodel.cpp" line="33"/>
         <source>Message</source>
-        <translation type="unfinished"></translation>
+        <translation>Nachricht</translation>
     </message>
     <message>
         <location filename="../gui/notificationmodel.cpp" line="35"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeit</translation>
     </message>
     <message>
         <location filename="../gui/notificationmodel.cpp" line="76"/>
         <source>unspecified</source>
-        <translation type="unfinished"></translation>
+        <translation>nicht angegeben</translation>
     </message>
 </context>
 <context>
@@ -968,7 +968,7 @@
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="6"/>
         <source>Auto correction</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatische Korrektur</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="15"/>
@@ -978,17 +978,17 @@
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="25"/>
         <source>Auto correction/completion features to be used</source>
-        <translation type="unfinished"></translation>
+        <translation>Zu verwendende automatische Korrektur-/Vervollständigungsfunktionen</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="31"/>
         <source>Insert title from filename if none present</source>
-        <translation type="unfinished"></translation>
+        <translation>Titel aus Dateiname einfügen, falls nicht vorhanden</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="38"/>
         <source>Trim whitespaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Leerzeichen entfernen</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="45"/>
@@ -998,27 +998,27 @@
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="52"/>
         <source>Fix umlauts (replaces ae with ä for example)</source>
-        <translation type="unfinished"></translation>
+        <translation>Umlaute korrigieren (ersetzt z. B. ae durch ä)</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="62"/>
         <source>Custom substitution</source>
-        <translation type="unfinished"></translation>
+        <translation>Benutzerdefinierte Ersetzung</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="71"/>
         <source>Match pattern</source>
-        <translation type="unfinished"></translation>
+        <translation>Übereinstimmungsmuster</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="78"/>
         <source>Replacement</source>
-        <translation type="unfinished"></translation>
+        <translation>Ersetzung</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="85"/>
         <source>regular expression</source>
-        <translation type="unfinished"></translation>
+        <translation>regulärer Ausdruck</translation>
     </message>
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="92"/>
@@ -1028,7 +1028,7 @@
     <message>
         <location filename="../gui/editorautocorrectionoptionpage.ui" line="102"/>
         <source>Fields to apply the auto correction on</source>
-        <translation type="unfinished"></translation>
+        <translation>Felder, auf die die automatische Korrektur angewendet werden soll</translation>
     </message>
 </context>
 <context>
@@ -1036,37 +1036,37 @@
     <message>
         <location filename="../gui/editordbqueryoptionpage.ui" line="6"/>
         <source>Metadata search</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadaten-Suche</translation>
     </message>
     <message>
         <location filename="../gui/editordbqueryoptionpage.ui" line="15"/>
         <source>MusicBrainz URL</source>
-        <translation type="unfinished"></translation>
+        <translation>MusicBrainz-URL</translation>
     </message>
     <message>
         <location filename="../gui/editordbqueryoptionpage.ui" line="22"/>
         <source>https://musicbrainz.org/ws/2</source>
-        <translation type="unfinished"></translation>
+        <translation>https://musicbrainz.org/ws/2</translation>
     </message>
     <message>
         <location filename="../gui/editordbqueryoptionpage.ui" line="29"/>
         <source>Cover Art Archive URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover-Art-Archiv-URL</translation>
     </message>
     <message>
         <location filename="../gui/editordbqueryoptionpage.ui" line="36"/>
         <source>http://coverartarchive.org</source>
-        <translation type="unfinished"></translation>
+        <translation>http://coverartarchive.org</translation>
     </message>
     <message>
         <location filename="../gui/editordbqueryoptionpage.ui" line="43"/>
         <source>LyricWiki URL</source>
-        <translation type="unfinished"></translation>
+        <translation>LyricWiki-URL</translation>
     </message>
     <message>
         <location filename="../gui/editordbqueryoptionpage.ui" line="50"/>
         <source>https://lyrics.fandom.com</source>
-        <translation type="unfinished"></translation>
+        <translation>https://lyrics.fandom.com</translation>
     </message>
 </context>
 <context>
@@ -1074,12 +1074,12 @@
     <message>
         <location filename="../gui/editorfieldsoptionpage.ui" line="14"/>
         <source>Fields</source>
-        <translation type="unfinished"></translation>
+        <translation>Felder</translation>
     </message>
     <message>
         <location filename="../gui/editorfieldsoptionpage.ui" line="23"/>
         <source>Fields to be shown</source>
-        <translation type="unfinished"></translation>
+        <translation>Anzuzeigende Felder</translation>
     </message>
     <message>
         <location filename="../gui/editorfieldsoptionpage.ui" line="64"/>
@@ -1101,32 +1101,32 @@ Remarks
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="6"/>
         <source>General</source>
-        <translation type="unfinished"></translation>
+        <translation>Allgemein</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="15"/>
         <source>Keep field  values from previously shown file when the value of the opened file is empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Feldwerte aus der zuvor angezeigten Datei beibehalten, wenn der Wert der geöffneten Datei leer ist</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="21"/>
         <source>No, disable this feature</source>
-        <translation type="unfinished"></translation>
+        <translation>Nein, deaktiviere diese Funktion</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="31"/>
         <source>Yes, but only if both files are in the sa&amp;me directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Ja, aber nur, wenn beide Dateien im sa&amp;me Verzeichnis sind</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="41"/>
         <source>Yes, &amp;regardless where the files are stored</source>
-        <translation type="unfinished"></translation>
+        <translation>Ja, &amp;unabhäng</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="54"/>
         <source>Handling of multiple tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Umgang mit mehreren Tags</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="60"/>
@@ -1136,32 +1136,32 @@ Remarks
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="67"/>
         <source>Use always se&amp;parate editors</source>
-        <translation type="unfinished"></translation>
+        <translation>Immer se&amp;parate Editoren verwenden</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="77"/>
         <source>Miscellaneous</source>
-        <translation type="unfinished"></translation>
+        <translation>Verschiedenes</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="83"/>
         <source>Save changings and open next file when pressing enter</source>
-        <translation type="unfinished"></translation>
+        <translation>Änderungen speichern und nächste Datei beim Drücken der Eingabetaste öffnen</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="90"/>
         <source>Ask before deleting all tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Vor dem Löschen aller Tags nachfragen</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="97"/>
         <source>Hide tag selection combo box when not needed</source>
-        <translation type="unfinished"></translation>
+        <translation>Tag-Auswahl-Kombinationsfeld ausblenden, wenn nicht benötigt</translation>
     </message>
     <message>
         <location filename="../gui/editorgeneraloptionpage.ui" line="104"/>
         <source>Hide cover buttons</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover-Schaltflächen ausblenden</translation>
     </message>
 </context>
 <context>
@@ -1169,17 +1169,17 @@ Remarks
     <message>
         <location filename="../gui/editortempoptionpage.ui" line="14"/>
         <source>Temp files</source>
-        <translation type="unfinished"></translation>
+        <translation>Temporäre Dateien</translation>
     </message>
     <message>
         <location filename="../gui/editortempoptionpage.ui" line="20"/>
         <source>Directory to store temporary/backup files</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzeichnis zum Speichern temporärer/Sicherungsdateien</translation>
     </message>
     <message>
         <location filename="../gui/settingsdialog.cpp" line="161"/>
         <source>To avoid unnecessary copying this directory should be on the same partition as the files you want to edit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Um unnötiges Kopieren zu vermeiden, sollte dieses Verzeichnis auf derselben Partition liegen wie die Dateien, die Sie bearbeiten möchten.</translation>
     </message>
 </context>
 <context>
@@ -1187,52 +1187,52 @@ Remarks
     <message>
         <location filename="../gui/entertargetdialog.ui" line="14"/>
         <source>Select target</source>
-        <translation type="unfinished"></translation>
+        <translation>Ziel auswählen</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="35"/>
         <source>Level</source>
-        <translation type="unfinished"></translation>
+        <translation>Ebene</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="42"/>
         <source>Level name</source>
-        <translation type="unfinished"></translation>
+        <translation>Level-Name</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="52"/>
         <source>Tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>Spuren</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="59"/>
         <source>Chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="66"/>
         <source>Editions</source>
-        <translation type="unfinished"></translation>
+        <translation>Editionen</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="73"/>
         <source>Attachments</source>
-        <translation type="unfinished"></translation>
+        <translation>Anhänge</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="120"/>
         <source>The current target level can not be displayed and will be discarded when confirming.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die aktuelle Zielstufe kann nicht angezeigt werden und wird bei der Bestätigung verworfen.</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="161"/>
         <source>Abort</source>
-        <translation type="unfinished"></translation>
+        <translation>Abbrechen</translation>
     </message>
     <message>
         <location filename="../gui/entertargetdialog.ui" line="174"/>
         <source>Confirm</source>
-        <translation type="unfinished"></translation>
+        <translation>Bestätigen</translation>
     </message>
 </context>
 <context>
@@ -1240,22 +1240,22 @@ Remarks
     <message>
         <location filename="../gui/filebrowsergeneraloptionpage.ui" line="14"/>
         <source>General</source>
-        <translation type="unfinished"></translation>
+        <translation>Allgemein</translation>
     </message>
     <message>
         <location filename="../gui/filebrowsergeneraloptionpage.ui" line="23"/>
         <source>Miscellaneous</source>
-        <translation type="unfinished"></translation>
+        <translation>Verschiedenes</translation>
     </message>
     <message>
         <location filename="../gui/filebrowsergeneraloptionpage.ui" line="29"/>
         <source>Hide backup/temporary files</source>
-        <translation type="unfinished"></translation>
+        <translation>Sicherungs-/Temporärdateien ausblenden</translation>
     </message>
     <message>
         <location filename="../gui/filebrowsergeneraloptionpage.ui" line="36"/>
         <source>Read only</source>
-        <translation type="unfinished"></translation>
+        <translation>Nur lesen</translation>
     </message>
 </context>
 <context>
@@ -1263,17 +1263,17 @@ Remarks
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="202"/>
         <source>Property</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigenschaft</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="204"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>Wert</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="296"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="297"/>
@@ -1281,96 +1281,96 @@ Remarks
         <location filename="../gui/fileinfomodel.cpp" line="416"/>
         <location filename="../gui/fileinfomodel.cpp" line="518"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Größe</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="300"/>
         <location filename="../gui/fileinfomodel.cpp" line="419"/>
         <source>Duration</source>
-        <translation type="unfinished"></translation>
+        <translation>Dauer</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="301"/>
         <source>Overall avg. bitrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Durchschnittliche Bitrate</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="303"/>
         <location filename="../gui/fileinfomodel.cpp" line="519"/>
         <source>Mime-type</source>
-        <translation type="unfinished"></translation>
+        <translation>Mime-Typ</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="311"/>
         <source>Container</source>
-        <translation type="unfinished"></translation>
+        <translation>Container</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="330"/>
         <source>Title (segment %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Titel (Segment %1)</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="333"/>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>Titel</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="336"/>
         <location filename="../gui/fileinfomodel.cpp" line="362"/>
         <location filename="../gui/fileinfomodel.cpp" line="405"/>
         <source>Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Version</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="337"/>
         <source>Read version</source>
-        <translation type="unfinished"></translation>
+        <translation>Version lesen</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="338"/>
         <source>Document type</source>
-        <translation type="unfinished"></translation>
+        <translation>Dokumenttyp</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="339"/>
         <source>Document version</source>
-        <translation type="unfinished"></translation>
+        <translation>Dokumentversion</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="340"/>
         <source>Document read version</source>
-        <translation type="unfinished"></translation>
+        <translation>Version des gelesenen Dokuments</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="341"/>
         <source>Tag position</source>
-        <translation type="unfinished"></translation>
+        <translation>Tagposition</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="342"/>
         <source>Index position</source>
-        <translation type="unfinished"></translation>
+        <translation>Indexposition</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="345"/>
         <source>Muxing application</source>
-        <translation type="unfinished"></translation>
+        <translation>Multiplex-Anwendung</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="348"/>
         <source>Writing application</source>
-        <translation type="unfinished"></translation>
+        <translation>Anwendung wird geschrieben</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="351"/>
         <source>Padding size</source>
-        <translation type="unfinished"></translation>
+        <translation>Polstergröße</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="355"/>
         <source>Tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Tags</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/fileinfomodel.cpp" line="357"/>
@@ -1383,18 +1383,18 @@ Remarks
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="364"/>
         <source>Target level</source>
-        <translation type="unfinished"></translation>
+        <translation>Zielstufe</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="367"/>
         <source>Field count</source>
-        <translation type="unfinished"></translation>
+        <translation>Feldanzahl</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="374"/>
         <location filename="../gui/fileinfomodel.cpp" line="557"/>
         <source>Tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>Spuren</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/fileinfomodel.cpp" line="378"/>
@@ -1415,7 +1415,7 @@ Remarks
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="387"/>
         <source>Track #%1</source>
-        <translation type="unfinished"></translation>
+        <translation>Track #%1</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="389"/>
@@ -1423,197 +1423,197 @@ Remarks
         <location filename="../gui/fileinfomodel.cpp" line="532"/>
         <location filename="../gui/fileinfomodel.cpp" line="576"/>
         <source>ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="390"/>
         <source>Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Nummer</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="391"/>
         <location filename="../gui/fileinfomodel.cpp" line="517"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Name</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="392"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Typ</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="394"/>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Format</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="396"/>
         <source>Abbreviation</source>
-        <translation type="unfinished"></translation>
+        <translation>Abkürzung</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="402"/>
         <source>Level</source>
-        <translation type="unfinished"></translation>
+        <translation>Stufe</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="410"/>
         <source>Extension</source>
-        <translation type="unfinished"></translation>
+        <translation>Erweiterung</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="413"/>
         <source>Format/codec ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Format-/Codec-ID</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="422"/>
         <source>Avg. bitrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Durchschn. Bitrate</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="425"/>
         <source>Max. bitrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Max. Bitrate</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="428"/>
         <source>Creation time</source>
-        <translation type="unfinished"></translation>
+        <translation>Erstellungszeit</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="431"/>
         <source>Modification time</source>
-        <translation type="unfinished"></translation>
+        <translation>Änderungszeit</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="434"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Sprache</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="437"/>
         <source>Compressor name</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompressorname</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="440"/>
         <source>Sampling frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Abtastrate</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="446"/>
         <source>Frame count</source>
-        <translation type="unfinished"></translation>
+        <translation>Frame-Anzahl</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="446"/>
         <source>Sample count</source>
-        <translation type="unfinished"></translation>
+        <translation>Probenanzahl</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="449"/>
         <source>Bits per sample</source>
-        <translation type="unfinished"></translation>
+        <translation>Bits pro Sample</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="452"/>
         <source>Quality</source>
-        <translation type="unfinished"></translation>
+        <translation>Qualität</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="455"/>
         <source>Pixel size</source>
-        <translation type="unfinished"></translation>
+        <translation>Pixelgröße</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="458"/>
         <source>Display size</source>
-        <translation type="unfinished"></translation>
+        <translation>Bildschirmgröße</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="461"/>
         <source>Pixel Aspect Ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Pixel-Seitenverhältnis</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="464"/>
         <source>Cropping</source>
-        <translation type="unfinished"></translation>
+        <translation>Zuschneiden</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="467"/>
         <source>Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Auflösung</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="471"/>
         <source>Channel config</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanal-Konfiguration</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="475"/>
         <source>Channel count</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanalanzahl</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="477"/>
         <source>Bit depth</source>
-        <translation type="unfinished"></translation>
+        <translation>Bit-Tiefe</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="478"/>
         <source>Frames per second</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilder pro Sekunde</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="479"/>
         <source>Chroma format</source>
-        <translation type="unfinished"></translation>
+        <translation>Chroma-Format</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="482"/>
         <source>interlaced</source>
-        <translation type="unfinished"></translation>
+        <translation>interlaced</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="485"/>
         <location filename="../gui/fileinfomodel.cpp" line="547"/>
         <source>disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>deaktiviert</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="488"/>
         <location filename="../gui/fileinfomodel.cpp" line="582"/>
         <source>default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="491"/>
         <source>forced</source>
-        <translation type="unfinished"></translation>
+        <translation>erzwungen</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="494"/>
         <source>has lacing</source>
-        <translation type="unfinished"></translation>
+        <translation>hat Schnürung</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="497"/>
         <source>encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>verschlüsselt</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="500"/>
         <location filename="../gui/fileinfomodel.cpp" line="550"/>
         <location filename="../gui/fileinfomodel.cpp" line="588"/>
         <source>Labeled as</source>
-        <translation type="unfinished"></translation>
+        <translation>Etikettiert als</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="508"/>
         <source>Attachments</source>
-        <translation type="unfinished"></translation>
+        <translation>Anhänge</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/fileinfomodel.cpp" line="510"/>
@@ -1626,43 +1626,43 @@ Remarks
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="514"/>
         <source>Attachment #%1</source>
-        <translation type="unfinished"></translation>
+        <translation>Anhang #%1</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="520"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschreibung</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="530"/>
         <source>Chapter #%1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel #%1</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="534"/>
         <source>Name (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Name (%1)</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="537"/>
         <source>Start time</source>
-        <translation type="unfinished"></translation>
+        <translation>Startzeit</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="540"/>
         <source>End time</source>
-        <translation type="unfinished"></translation>
+        <translation>Endzeit</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="544"/>
         <location filename="../gui/fileinfomodel.cpp" line="579"/>
         <source>hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>versteckt</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="568"/>
         <source>Editions</source>
-        <translation type="unfinished"></translation>
+        <translation>Editionen</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/fileinfomodel.cpp" line="571"/>
@@ -1675,17 +1675,17 @@ Remarks
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="574"/>
         <source>Edition #%1</source>
-        <translation type="unfinished"></translation>
+        <translation>Edition #%1</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="585"/>
         <source>ordered</source>
-        <translation type="unfinished"></translation>
+        <translation>bestellt</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="597"/>
         <source>Chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/fileinfomodel.cpp" line="599"/>
@@ -1698,17 +1698,17 @@ Remarks
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="613"/>
         <source>Structure</source>
-        <translation type="unfinished"></translation>
+        <translation>Struktur</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="633"/>
         <source>Diagnostic messages</source>
-        <translation type="unfinished"></translation>
+        <translation>Diagnosemeldungen</translation>
     </message>
     <message>
         <location filename="../gui/fileinfomodel.cpp" line="637"/>
         <source>Diagnostic messages from reparsing</source>
-        <translation type="unfinished"></translation>
+        <translation>Diagnosemeldungen beim Neuparsing</translation>
     </message>
 </context>
 <context>
@@ -1716,24 +1716,24 @@ Remarks
     <message>
         <location filename="../gui/filelayout.ui" line="12"/>
         <source>File layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Dateilayout</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="46"/>
         <source>Padding</source>
-        <translation type="unfinished"></translation>
+        <translation>Auffüllung</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="67"/>
         <location filename="../gui/filelayout.ui" line="90"/>
         <location filename="../gui/filelayout.ui" line="119"/>
         <source> byte</source>
-        <translation type="unfinished"></translation>
+        <translation>Byte</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="140"/>
         <source>Preferred tag position</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevorzugte Tagposition</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="21"/>
@@ -1741,49 +1741,50 @@ Remarks
 • enforces creation of a temporary/backup file
 • enforces use of preferred padding
 • causes longer saving-times</source>
-        <translation type="unfinished"></translation>
+        <translation>Erzwingen des Überschreibens beim Anwenden von</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="54"/>
         <source>Minimum padding</source>
-        <translation type="unfinished"></translation>
+        <translation>Mindestpolsterung</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="77"/>
         <source>Maximum padding</source>
-        <translation type="unfinished"></translation>
+        <translation>Maximaler Innenabstand</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="106"/>
         <source>Preferred padding</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevorzugte Polsterung</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="146"/>
         <source>Befo&amp;re (media) data / at the beginning of the file</source>
-        <translation type="unfinished"></translation>
+        <translation>Vo&amp;r (Medien-)Daten / am Anfang der Datei</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="153"/>
         <source>After (&amp;media) data / at the end of the file</source>
-        <translation type="unfinished"></translation>
+        <translation>Nach (&amp;media) Daten / am Ende der Datei</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="160"/>
         <location filename="../gui/filelayout.ui" line="201"/>
         <source>Keep &amp;previous position</source>
-        <translation type="unfinished"></translation>
+        <translation>Beibehalten &amp;vorherige Position</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="167"/>
         <source>Use preferred position even if putting the tags at
 another position would prevent rewriting the entire file</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevorzugte Position verwenden, auch wenn das Platzieren der Tags an
+einer anderen Position das erneute Schreiben der gesamten Datei verhindern würde</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="181"/>
         <source>Index position</source>
-        <translation type="unfinished"></translation>
+        <translation>Indexposition</translation>
     </message>
     <message>
         <location filename="../gui/filelayout.ui" line="187"/>
@@ -1799,17 +1800,17 @@ another position would prevent rewriting the entire file</source>
         <location filename="../gui/filelayout.ui" line="208"/>
         <source>Use preferred position even if putting the index at
 another position would prevent rewriting the entire file</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevorzugte Position verwenden, auch wenn das Platzieren des Index an einer anderen Position das Umschreiben der gesamten Datei verhindern würde</translation>
     </message>
     <message>
         <location filename="../gui/settingsdialog.cpp" line="573"/>
         <source>Minimum padding must be less or equal than maximum padding.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Mindestpolsterung muss kleiner oder gleich der Maximalpolsterung sein.</translation>
     </message>
     <message>
         <location filename="../gui/settingsdialog.cpp" line="639"/>
         <source>These options might be ignored if not supported by either the format or the implementation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Diese Optionen werden möglicherweise ignoriert, wenn sie weder vom Format noch von der Implementierung unterstützt werden.</translation>
     </message>
 </context>
 <context>
@@ -1822,27 +1823,27 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../dbquery/dbquery.cpp" line="361"/>
         <source>Search</source>
-        <translation type="unfinished"></translation>
+        <translation>Suche</translation>
     </message>
     <message>
         <location filename="../dbquery/dbquery.cpp" line="366"/>
         <source>Redirection to: </source>
-        <translation type="unfinished"></translation>
+        <translation>Weiterleitung zu:</translation>
     </message>
     <message>
         <location filename="../dbquery/dbquery.cpp" line="344"/>
         <source>Server replied no data.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Server hat keine Daten zurückgegeben.</translation>
     </message>
     <message>
         <location filename="../dbquery/dbquery.cpp" line="381"/>
         <source>Aborted by user.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vom Benutzer abgebrochen.</translation>
     </message>
     <message>
         <location filename="../dbquery/dbquery.cpp" line="406"/>
         <source>Internal error: context for cover reply invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Interner Fehler: Kontext für Cover-Antwort ungültig</translation>
     </message>
 </context>
 <context>
@@ -1850,17 +1851,17 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/id3v1optionpage.ui" line="14"/>
         <source>ID3v1</source>
-        <translation type="unfinished"></translation>
+        <translation>ID3v1</translation>
     </message>
     <message>
         <location filename="../gui/id3v1optionpage.ui" line="23"/>
         <source>Usage when saving MP3 files</source>
-        <translation type="unfinished"></translation>
+        <translation>Nutzung beim Speichern von MP3-Dateien</translation>
     </message>
     <message>
         <location filename="../gui/id3v1optionpage.ui" line="29"/>
         <source>Always &amp;create an ID3v1 tag</source>
-        <translation type="unfinished"></translation>
+        <translation>Immer ein ID3v1-Tag &amp;erstellen</translation>
     </message>
     <message>
         <location filename="../gui/id3v1optionpage.ui" line="39"/>
@@ -1870,7 +1871,7 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/id3v1optionpage.ui" line="49"/>
         <source>&amp;Remove existing ID3v1 tag</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Vorhandenes ID3v1-Tag entfernen</translation>
     </message>
 </context>
 <context>
@@ -1878,17 +1879,17 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="14"/>
         <source>ID3v2</source>
-        <translation type="unfinished"></translation>
+        <translation>ID3v2</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="23"/>
         <source>Usage when saving MP3 files</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwendung beim Speichern von MP3-Dateien</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="29"/>
         <source>Always &amp;create an ID3v2 tag</source>
-        <translation type="unfinished"></translation>
+        <translation>Immer ein ID3v2-Tag &amp;erstellen</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="39"/>
@@ -1898,42 +1899,42 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="49"/>
         <source>&amp;Never create an ID3v2 tag and remove existing</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Nie ein ID3v2-Tag erstellen und vorhandene entfernen</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="62"/>
         <source>Version to be used</source>
-        <translation type="unfinished"></translation>
+        <translation>Zu verwendende Version</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="68"/>
         <source>&amp;2.3.0</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;2.3.0</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="78"/>
         <source>2.&amp;4.0</source>
-        <translation type="unfinished"></translation>
+        <translation>2.&amp;4.0</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="88"/>
         <source>2.2.&amp;0</source>
-        <translation type="unfinished"></translation>
+        <translation>2.2.&amp;0</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="98"/>
         <source>Keep version of existing tag if present</source>
-        <translation type="unfinished"></translation>
+        <translation>Version des vorhandenen Tags beibehalten, falls vorhanden</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="108"/>
         <source>Behavior when multiple successive ID3v2 tags are found</source>
-        <translation type="unfinished"></translation>
+        <translation>Verhalten bei mehreren aufeinanderfolgenden ID3v2-Tags</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="114"/>
         <source>&amp;Merge them (recommend)</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Zusammenführen (empfohlen)</translation>
     </message>
     <message>
         <location filename="../gui/id3v2optionpage.ui" line="124"/>
@@ -1946,12 +1947,12 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="6"/>
         <source>Convert image</source>
-        <translation type="unfinished"></translation>
+        <translation>Bild konvertieren</translation>
     </message>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="27"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Größe</translation>
     </message>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="52"/>
@@ -1962,27 +1963,27 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="68"/>
         <source>x</source>
-        <translation type="unfinished"></translation>
+        <translation>x</translation>
     </message>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="97"/>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Format</translation>
     </message>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="107"/>
         <source>Aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Seitenverhältnis</translation>
     </message>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="145"/>
         <source>Abort</source>
-        <translation type="unfinished"></translation>
+        <translation>Abbrechen</translation>
     </message>
     <message>
         <location filename="../gui/imageconversiondialog.ui" line="159"/>
         <source>Confirm</source>
-        <translation type="unfinished"></translation>
+        <translation>Bestätigen</translation>
     </message>
 </context>
 <context>
@@ -1990,7 +1991,7 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/infooptionpage.ui" line="14"/>
         <source>File info</source>
-        <translation type="unfinished"></translation>
+        <translation>Dateiinfo</translation>
     </message>
     <message>
         <location filename="../gui/infooptionpage.ui" line="23"/>
@@ -2002,7 +2003,7 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/infooptionpage.ui" line="32"/>
         <source>Don&apos;t use web view</source>
-        <translation type="unfinished"></translation>
+        <translation>Web-View nicht verwenden</translation>
     </message>
 </context>
 <context>
@@ -2010,43 +2011,43 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="58"/>
         <source>Unable to fetch cover: Album ID unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover konnte nicht abgerufen werden: Album-ID unbekannt</translation>
     </message>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="99"/>
         <source>Unable to fetch lyrics: Artist or title is unknown.</source>
-        <translation type="unfinished"></translation>
+        <translation>Liedtexte konnten nicht abgerufen werden: Künstler oder Titel ist unbekannt.</translation>
     </message>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="231"/>
         <source>Internal error: context for song details reply invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Interner Fehler: Kontext für die Songdetails-Antwort ungültig</translation>
     </message>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="274"/>
         <source>Unable to parse song details: </source>
-        <translation type="unfinished"></translation>
+        <translation>Songdetails konnten nicht gelesen werden:</translation>
     </message>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="286"/>
         <source>Song details requested for %1/%2 do not contain URL for Wiki page or do not match requested song; using self-crafted link instead</source>
-        <translation type="unfinished"></translation>
+        <translation>Die für %1/%2 angeforderten Songdetails enthalten keine URL zur Wiki-Seite oder stimmen nicht mit dem angeforderten Song überein; es wird stattdessen ein selbst erstellter Link verwendet.</translation>
     </message>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="316"/>
         <location filename="../dbquery/lyricswikia.cpp" line="359"/>
         <source>Internal error: context for LyricsWikia page reply invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Interner Fehler: Kontext für die LyricsWikia-Seitenantwort ungültig</translation>
     </message>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="326"/>
         <source>Song details requested for %1/%2 do not contain lyrics</source>
-        <translation type="unfinished"></translation>
+        <translation>Die angeforderten Songdetails für %1/%2 enthalten keine Songtexte</translation>
     </message>
     <message>
         <location filename="../dbquery/lyricswikia.cpp" line="381"/>
         <source>Album details requested for %1/%2 do not contain cover</source>
-        <translation type="unfinished"></translation>
+        <translation>Die für %1/%2 angeforderten Album-Details enthalten kein Cover</translation>
     </message>
 </context>
 <context>
@@ -2054,112 +2055,112 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/mainwindow.ui" line="14"/>
         <source>Tag editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Tag-Editor</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="54"/>
         <source>Fi&amp;le</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Datei</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="69"/>
         <source>Di&amp;rectory</source>
-        <translation type="unfinished"></translation>
+        <translation>Ve&amp;rzeichnis</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="77"/>
         <source>?</source>
-        <translation type="unfinished"></translation>
+        <translation>?</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="83"/>
         <source>A&amp;pplication</source>
-        <translation type="unfinished"></translation>
+        <translation>An&amp;wendung</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="106"/>
         <source>File sele&amp;ction</source>
-        <translation type="unfinished"></translation>
+        <translation>Datei sele&amp;ktion</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="144"/>
         <source>Select next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Nächste Datei auswählen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="156"/>
         <source>&amp;Metadata search</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Metadaten-Suche</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="172"/>
         <source>Save &amp;entered tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Speichern &amp;eingegebene Tags</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="175"/>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+S</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="187"/>
         <source>&amp;Delete all tags</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Alle Tags löschen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="190"/>
         <source>Ctrl+D</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+D</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="202"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Schließen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="205"/>
         <source>Ctrl+Q</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+Q</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="214"/>
         <source>&amp;Select next file</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Nächste Datei auswählen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="217"/>
         <source>F6</source>
-        <translation type="unfinished"></translation>
+        <translation>F6</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="226"/>
         <source>&amp;Rename files using tags</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Dateien mit Tags umbenennen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="229"/>
         <source>F2</source>
-        <translation type="unfinished"></translation>
+        <translation>F2</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="238"/>
         <source>&amp;Open</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Öffnen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="241"/>
         <source>Ctrl+O</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+O</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="253"/>
         <source>&amp;Save file information as HTML document</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Dateiinformationen als HTML-Dokument speichern</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="256"/>
         <source>Ctrl+H</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+H</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="265"/>
@@ -2169,122 +2170,122 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/mainwindow.ui" line="268"/>
         <source>F3</source>
-        <translation type="unfinished"></translation>
+        <translation>F3</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="277"/>
         <source>&amp;About</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Über</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="286"/>
         <source>&amp;Quit</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Beenden</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="295"/>
         <source>&amp;Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Einstellungen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="298"/>
         <source>F8</source>
-        <translation type="unfinished"></translation>
+        <translation>F8</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="310"/>
         <source>&amp;Reload (reverts all changes!)</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Neu laden (setzt alle Änderungen zurück!)</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="313"/>
         <source>F5</source>
-        <translation type="unfinished"></translation>
+        <translation>F5</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="325"/>
         <source>&amp;Play (external player)</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Abspielen (externer Player)</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="328"/>
         <source>Ctrl+E</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+E</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="337"/>
         <source>&amp;Toggle metadata search</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Metadatensuche umschalten</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="340"/>
         <source>F10</source>
-        <translation type="unfinished"></translation>
+        <translation>F10</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="352"/>
         <source>Save (entered tags) &amp;as ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Speichern (eingegebene Tags) &amp;als ...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="355"/>
         <source>Ctrl+Shift+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+S</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="364"/>
         <source>&amp;Lock layout</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Layout sperren</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="372"/>
         <source>New window</source>
-        <translation type="unfinished"></translation>
+        <translation>Neues Fenster</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="117"/>
         <source>Check for updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Nach Updates suchen</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="205"/>
         <source>Unlock layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Layout entsperren</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="227"/>
         <source>Lock layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Layout sperren</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="260"/>
         <source>Unable to close while the file operation is still ongoing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kann nicht geschlossen werden, während die Dateioperation noch im Gange ist.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="388"/>
         <source>No file opened.</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine Datei geöffnet.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="425"/>
         <source>A tag editing utility supporting ID3, MP4 (iTunes style), Vorbis and Matroska tags.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ein Tag-Bearbeitungswerkzeug, das ID3-, MP4- (iTunes-Stil), Vorbis- und Matroska-Tags unterstützt.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="573"/>
         <source>Unable to show the next file because it can&apos;t be found anymore.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die nächste Datei kann nicht angezeigt werden, da sie nicht mehr gefunden werden kann.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="583"/>
         <source>Open file - </source>
-        <translation type="unfinished"></translation>
+        <translation>Datei öffnen -</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="595"/>
         <source>Save changes as - </source>
-        <translation type="unfinished"></translation>
+        <translation>Änderungen speichern als -</translation>
     </message>
 </context>
 <context>
@@ -2292,7 +2293,7 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../dbquery/musicbrainz.cpp" line="55"/>
         <source>Unable to fetch cover: Album ID unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Cover konnte nicht abgerufen werden: Album-ID unbekannt</translation>
     </message>
 </context>
 <context>
@@ -2300,7 +2301,7 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/notificationlabel.cpp" line="105"/>
         <source>Notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>Benachrichtigungen</translation>
     </message>
 </context>
 <context>
@@ -2308,17 +2309,17 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/pathlineedit.cpp" line="56"/>
         <source>Select directory ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzeichnis auswählen ...</translation>
     </message>
     <message>
         <location filename="../gui/pathlineedit.cpp" line="66"/>
         <source>Open</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffnen</translation>
     </message>
     <message>
         <location filename="../gui/pathlineedit.cpp" line="68"/>
         <source>Explore</source>
-        <translation type="unfinished"></translation>
+        <translation>Erkunden</translation>
     </message>
 </context>
 <context>
@@ -2326,53 +2327,53 @@ another position would prevent rewriting the entire file</source>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="6"/>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Formular</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="39"/>
         <source>Switch type</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaltertyp</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="56"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschreibung</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="63"/>
         <source>empty</source>
-        <translation type="unfinished"></translation>
+        <translation>leer</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="149"/>
         <location filename="../gui/picturepreviewselection.cpp" line="799"/>
         <source>Add</source>
-        <translation type="unfinished"></translation>
+        <translation>Hinzufügen</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="162"/>
         <source>Remove</source>
-        <translation type="unfinished"></translation>
+        <translation>Entfernen</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="175"/>
         <source>Extract</source>
-        <translation type="unfinished"></translation>
+        <translation>Extrahieren</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="188"/>
         <source>Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Anzeige</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="195"/>
         <source>Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Wiederherstellen</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.cpp" line="179"/>
         <source>Other</source>
-        <translation type="unfinished"></translation>
+        <translation>Andere</translation>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.cpp" line="179"/>
