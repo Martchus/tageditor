@@ -1820,12 +1820,12 @@ another position would prevent rewriting the entire file</source>
         <translation>&lt;p&gt;您是否要将表单从 &lt;i&gt;%1&lt;/i&gt; 重定向至 &lt;i&gt;%2&lt;/i&gt;？&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="361"/>
+        <location filename="../dbquery/dbquery.cpp" line="362"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="366"/>
+        <location filename="../dbquery/dbquery.cpp" line="369"/>
         <source>Redirection to: </source>
         <translation>重定向至： </translation>
     </message>
@@ -1835,12 +1835,12 @@ another position would prevent rewriting the entire file</source>
         <translation>服务器未返回数据。</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="381"/>
+        <location filename="../dbquery/dbquery.cpp" line="384"/>
         <source>Aborted by user.</source>
         <translation>被用户取消。</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="406"/>
+        <location filename="../dbquery/dbquery.cpp" line="409"/>
         <source>Internal error: context for cover reply invalid</source>
         <translation>内部错误：封面返回上下文无效</translation>
     </message>
@@ -2347,7 +2347,7 @@ another position would prevent rewriting the entire file</source>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="149"/>
-        <location filename="../gui/picturepreviewselection.cpp" line="799"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="805"/>
         <source>Add</source>
         <translation>添加</translation>
     </message>
@@ -2488,7 +2488,7 @@ another position would prevent rewriting the entire file</source>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.cpp" line="431"/>
-        <location filename="../gui/picturepreviewselection.cpp" line="581"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="582"/>
         <source>Enter/confirm MIME type</source>
         <translation>输入/确认 MIME 类型</translation>
     </message>
@@ -2508,7 +2508,7 @@ another position would prevent rewriting the entire file</source>
         <translation>无法从剪贴板加载图片。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="857"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="863"/>
         <source>Resize/convert assigned image</source>
         <translation>调整指定图像的尺寸或转换图像格式</translation>
     </message>
@@ -2578,7 +2578,7 @@ another position would prevent rewriting the entire file</source>
         <translation>无法打开输出文件。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="808"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="814"/>
         <source>The attached image can&apos;t be found.</source>
         <translation>无法找到图片附件。</translation>
     </message>
@@ -2593,67 +2593,67 @@ another position would prevent rewriting the entire file</source>
         <translation>没有图片附件。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="582"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="584"/>
         <source>Confirm or enter the MIME type of the selected file. This merely changes the &lt;i&gt;assumed&lt;/i&gt; format. &lt;i&gt;No&lt;/i&gt; image format conversion done.</source>
         <translation>确认或输入所选文件的MIME类型。此操作仅更改&lt;i&gt;预设&lt;/i&gt;格式，&lt;i&gt;不会&lt;/i&gt;进行任何图像格式转换。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="611"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="617"/>
         <source>JPEG</source>
         <translation>JPEG</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="611"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="617"/>
         <source>PNG</source>
         <translation>PNG</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="612"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="618"/>
         <source>Ignore</source>
         <translation>忽略</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="612"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="618"/>
         <source>Keep</source>
         <translation>保留</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="612"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="618"/>
         <source>Keep by expanding</source>
         <translation>通过扩展保持</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="627"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="633"/>
         <source>Unable to scale image.</source>
         <translation>无法缩放图片。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="797"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="803"/>
         <source>No image (of the selected type) attached.</source>
         <translation>未附加（所选类型的）图像。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="819"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="825"/>
         <source>Unable to display attached image.</source>
         <translation>无法显示图片附件。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="828"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="834"/>
         <source>Change</source>
         <translation>更改</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="843"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="849"/>
         <source>Paste from clipboard as JPEG</source>
         <translation>从剪贴板粘贴为 JPEG 格式</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="847"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="853"/>
         <source>Paste from clipboard as PNG</source>
         <translation>从剪贴板粘贴为 PNG 格式</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="854"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="860"/>
         <source>Change MIME-type</source>
         <translation>更改 MIME 类型</translation>
     </message>
@@ -3060,77 +3060,77 @@ Error in line %1: %3</source>
         <translation>无法重新载入文件，因为当前处理尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="956"/>
+        <location filename="../gui/tageditorwidget.cpp" line="957"/>
         <source>File could be parsed correctly.</source>
         <translation>文件解析成功。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="960"/>
+        <location filename="../gui/tageditorwidget.cpp" line="961"/>
         <source>File couldn&apos;t be parsed correctly.</source>
         <translation>文件解析失败。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="969"/>
+        <location filename="../gui/tageditorwidget.cpp" line="970"/>
         <source>There are warnings.</source>
         <translation>存在警告。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="973"/>
+        <location filename="../gui/tageditorwidget.cpp" line="974"/>
         <source>No write access; the file has been opened in read-only mode.</source>
         <translation>无写入权限；该文件已用只读模式打开。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="976"/>
+        <location filename="../gui/tageditorwidget.cpp" line="977"/>
         <source>File format is not supported (an ID3 tag can be added anyways).</source>
         <translation>文件格式不受支持（但仍可添加ID3标签）。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="980"/>
+        <location filename="../gui/tageditorwidget.cpp" line="981"/>
         <source>The file is composed of multiple segments. Dealing with such files has not been tested yet and might be broken.</source>
         <translation>该文件由多个段组成。目前尚未对这类文件进行处理测试，可能存在功能缺陷。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="940"/>
+        <location filename="../gui/tageditorwidget.cpp" line="941"/>
         <source>There is no (supported) tag assigned.</source>
         <translation>没有分配任何（支持的）标签。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1019"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1020"/>
         <source>The file %1 has been opened.</source>
         <translation>文件 %1 已被打开。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1066"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1067"/>
         <source>Saving tags ...</source>
         <translation>保存标签中...</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1039"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1040"/>
         <source>Unable to apply the entered tags to the file because the current process hasn&apos;t finished yet.</source>
         <translation>无法将输入的标签应用到文件，因为当前处理尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1100"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1101"/>
         <source>Do you really want to delete all tags from the file?</source>
         <translation>您确定要删除文件中的所有标签吗？</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1130"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1132"/>
         <source>Deleting all tags ...</source>
         <translation>删除所有标签...</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1091"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1092"/>
         <source>No file has been opened, so no tags can be deleted.</source>
         <translation>没有打开任何文件，因此无法删除标签。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1081"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1082"/>
         <source>Unable to delete all tags from the file because the current process hasn&apos;t been finished yet.</source>
         <translation>无法从文件中删除所有标签，因为当前处理尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1147"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1149"/>
         <source>Unable to start saving process because there an other process hasn&apos;t finished yet.</source>
         <translation>无法启动保存过程，因为另一个进程尚未完成。</translation>
     </message>
@@ -3150,54 +3150,54 @@ Error in line %1: %3</source>
         <translation>在浏览器中打开</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="927"/>
+        <location filename="../gui/tageditorwidget.cpp" line="928"/>
         <source>Opening file - </source>
         <translation>打开文件 - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1049"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1050"/>
         <source>No file has been opened, so tags can not be saved.</source>
         <translation>没有打开任何文件，所以无法保存标签。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1095"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1096"/>
         <source>The selected file has no tag (at least no supported), so there is nothing to delete.</source>
         <translation>所选文件没有标签（至少没有支持的标签），因此没有内容可删除。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1109"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1111"/>
         <source>Don&apos;t show this message again</source>
         <translation>不再显示此消息</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1119"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1121"/>
         <source>Deletion aborted.</source>
         <translation>删除操作中止。</translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1275"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1277"/>
         <source>Saving has been canceled and there is/are %1 warning(s) </source>
         <translation>
             <numerusform>保存操作已取消，存在 %1 个警告 </numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1278"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1280"/>
         <source>Saving has been canceled and there is/are %1 warning(s).</source>
         <translation>
             <numerusform>保存操作已取消，并有 %1 个警告。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1286"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1288"/>
         <source>The tags have been saved, but there is/are %1 warning(s) </source>
         <translation>
             <numerusform>标签已保存，但出现 %1 个警告。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1276"/>
-        <location filename="../gui/tageditorwidget.cpp" line="1287"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1278"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1289"/>
         <source>and %1 error(s).</source>
         <translation>
             <numerusform>以及 %1 错误。</numerusform>
@@ -3235,7 +3235,7 @@ Error in line %1: %3</source>
     </message>
     <message>
         <location filename="../gui/tageditorwidget.cpp" line="876"/>
-        <location filename="../gui/tageditorwidget.cpp" line="1216"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1218"/>
         <source>unknown error</source>
         <translation>未知错误</translation>
     </message>
@@ -3250,161 +3250,161 @@ Error in line %1: %3</source>
         <translation>无法打开文件，因为发生了输入/输出错误：%1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="929"/>
+        <location filename="../gui/tageditorwidget.cpp" line="930"/>
         <source>Tried to open file: </source>
         <translation>尝试打开文件： </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="965"/>
+        <location filename="../gui/tageditorwidget.cpp" line="966"/>
         <source>Errors occurred.</source>
         <translation>发生了错误。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1280"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1282"/>
         <source>Saving tags has been canceled.</source>
         <translation>已取消保存标签。</translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1289"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1291"/>
         <source>The tags have been saved, but there is/are %1 warning(s).</source>
         <translation>
             <numerusform>标签已保存，但存在 %1 条警告。</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1294"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1296"/>
         <source>The tags have been saved.</source>
         <translation>标签已保存。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1313"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1315"/>
         <source>The tags could not be saved. Check out the info box for details.</source>
         <translation>标签保存失败。请查看信息框了解详情。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1319"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1322"/>
         <source>Saving file - </source>
         <translation>保存文件 - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1321"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1324"/>
         <source>Tried to save file: </source>
         <translation>尝试保存文件： </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1340"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1343"/>
         <source>Automatic tag management</source>
         <translation>自动标签管理</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1341"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1344"/>
         <source>The container format of the selected file is not supported. The file can be treated as MP3 file (an ID3 tag according to the settings will be created). This might break the file. Do you want to continue?</source>
         <translation>所选文件的容器格式不受支持。该文件将被视为MP3文件处理（将根据设置创建ID3标签）。此操作可能导致文件损坏。是否继续？</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1344"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1348"/>
         <source>Treat file as MP3 file</source>
         <translation>将文件当作 MP3 文件处理</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1365"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1369"/>
         <source>The currently opened file changed on the disk.</source>
         <translation>当前打开的文件在磁盘上发生了更改。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1378"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1382"/>
         <source>Unable to close the file because the current process hasn&apos;t been finished yet.</source>
         <translation>无法关闭文件，因为当前处理尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1390"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1395"/>
         <source>Closing file - </source>
         <translation>关闭文件 - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1391"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1396"/>
         <source>Unable to close file: %1</source>
         <translation>无法关闭文件：%1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1392"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1397"/>
         <source>Tried to close file: </source>
         <translation>尝试关闭文件： </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1399"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1404"/>
         <source>The file has been closed.</source>
         <translation>该文件已关闭。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1406"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1411"/>
         <source>Unable to rename the file because the current process hasn&apos;t been finished yet.</source>
         <translation>无法重命名文件，因为当前处理任务尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1412"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1417"/>
         <source>Renaming file - </source>
         <translation>重命名文件 - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1413"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1418"/>
         <source>New file name:</source>
         <translation>新文件名：</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1448"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1454"/>
         <source>Unable to rename file: %1</source>
         <translation>无法重命名文件：%1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1449"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1455"/>
         <source>Tried to rename file: </source>
         <translation>尝试重命名文件： </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1456"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1462"/>
         <source>The file has been renamed.</source>
         <translation>该文件已被重命名。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1463"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1469"/>
         <source>Unable to save file information because the current process hasn&apos;t been finished yet.</source>
         <translation>无法保存文件信息，因为当前处理任务尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1467"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1473"/>
         <source>No file is opened.</source>
         <translation>没有打开任何文件。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1472"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1478"/>
         <source>No file information available.</source>
         <translation>没有可用的文件信息。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1481"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1487"/>
         <source>Unable to open file &quot;%1&quot;.</source>
         <translation>无法打开文件“%1”。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1489"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1495"/>
         <source>Unable to write to file &quot;%1&quot;.
 %2</source>
         <translation>无法写入文件“%1”。
 %2</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1504"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1510"/>
         <source>Save file information - </source>
         <translation>保存文件信息 - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1506"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1512"/>
         <source>Unable to open file.</source>
         <translation>无法打开文件。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="412"/>
+        <location filename="../gui/tageditorwidget.ui" line="415"/>
         <location filename="../gui/tageditorwidget.cpp" line="623"/>
         <source>Clear previous values</source>
         <translation>丢弃上一个文件的标签值</translation>
@@ -3415,52 +3415,52 @@ Error in line %1: %3</source>
         <translation>保留在同一目录中的上一文件的值</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1606"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1612"/>
         <source>A tag (with the selected target) already exists.</source>
         <translation>已存在一个标签（带有选定的目标）。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1602"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1608"/>
         <source>The tag can not be created.</source>
         <translation>无法创建该标签。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1633"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1639"/>
         <source>Unable to remove the tag because no file is opened.</source>
         <translation>无法移除标签，因为没有打开文件。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1629"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1635"/>
         <source>Unable to remove the tag because the current process hasn&apos;t been finished yet.</source>
         <translation>无法移除标签，因为当前处理任务尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1314"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1316"/>
         <source>The tags could not be saved because an IO error occurred: %1</source>
         <translation>无法保存标签，因为发生输入/输出错误：%1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1592"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1598"/>
         <source>Unable to add a tag because the current process hasn&apos;t been finished yet.</source>
         <translation>无法添加标签，因为当前操作尚未完成。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1596"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1602"/>
         <source>Unable to add a tag because no file is opened.</source>
         <translation>无法添加标签，因为没有打开文件。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1697"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1703"/>
         <source>Unable to change the target because no file is opened.</source>
         <translation>无法更改目标，因为没有打开文件。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1701"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1707"/>
         <source>Can not change the target of the selected tag because the tag does not support targets.</source>
         <translation>无法更改所选标签的目标，因为该标签不支持目标功能。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1693"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1699"/>
         <source>Unable to change the target because the current process hasn&apos;t been finished yet.</source>
         <translation>无法更改目标，因为当前操作任务尚未完成。</translation>
     </message>
@@ -3470,17 +3470,17 @@ Error in line %1: %3</source>
         <translation>未选择文件</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="46"/>
+        <location filename="../gui/tageditorwidget.ui" line="49"/>
         <source>Rename file</source>
         <translation>重命名文件</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="88"/>
+        <location filename="../gui/tageditorwidget.ui" line="91"/>
         <source>Document title</source>
         <translation>文档标题</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="153"/>
+        <location filename="../gui/tageditorwidget.ui" line="156"/>
         <source>Let you choose whether the values of the
 previously opened file should be cleared when
 opening the next file.
@@ -3491,13 +3491,13 @@ tagging multiple files of the same album.</source>
 保留这些值在为同一专辑的多个文件添加标签时可能很有用。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="160"/>
+        <location filename="../gui/tageditorwidget.ui" line="163"/>
         <location filename="../gui/tageditorwidget.cpp" line="629"/>
         <source>Keep previous values</source>
         <translation>保留上一文件的标签值</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="173"/>
+        <location filename="../gui/tageditorwidget.ui" line="176"/>
         <source>Let you enable or disable the automatic
 creation or removal of tags (according to
 the settings) when loading a file.
@@ -3508,12 +3508,12 @@ You can also create or remove tags manually.</source>
 您也可以手动创建或移除标签。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="180"/>
+        <location filename="../gui/tageditorwidget.ui" line="183"/>
         <source>Tag management</source>
         <translation>标签管理</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="193"/>
+        <location filename="../gui/tageditorwidget.ui" line="196"/>
         <source>Restores the original values read from
 the file reverting all unsaved changings.
 Only affects the currently shown tag
@@ -3526,105 +3526,105 @@ and none of the actions under
 “标签管理”下的任何操作。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="200"/>
+        <location filename="../gui/tageditorwidget.ui" line="203"/>
         <source>Restore</source>
         <translation>恢复</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="223"/>
+        <location filename="../gui/tageditorwidget.ui" line="226"/>
         <source>Clears all values. Only affects the
 currently shown tag.</source>
         <translation>清除所有值。
 仅影响当前显示的标签。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="227"/>
+        <location filename="../gui/tageditorwidget.ui" line="230"/>
         <source>Clear</source>
         <translation>清除</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="320"/>
+        <location filename="../gui/tageditorwidget.ui" line="323"/>
         <source>Aborts the saving process. The tageditor will try to restore the original file from the backup.</source>
         <translation>取消保存操作。标签编辑器将尝试从备份中恢复原始文件。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="323"/>
-        <location filename="../gui/tageditorwidget.cpp" line="1345"/>
+        <location filename="../gui/tageditorwidget.ui" line="326"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1349"/>
         <source>Abort</source>
         <translation>中止</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="354"/>
+        <location filename="../gui/tageditorwidget.ui" line="357"/>
         <source>Saves all entered values and reparses the file to verify</source>
         <translation>保存所有已输入的数值并重新解析文件以验证</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="357"/>
+        <location filename="../gui/tageditorwidget.ui" line="360"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="360"/>
+        <location filename="../gui/tageditorwidget.ui" line="363"/>
         <source>all entered values</source>
         <translation>所有已输入的值</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="367"/>
+        <location filename="../gui/tageditorwidget.ui" line="370"/>
         <source>Deletes all tags from the file and reparses the file to verify</source>
         <translation>删除文件中的所有标签，并重新解析文件以进行验证</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="370"/>
+        <location filename="../gui/tageditorwidget.ui" line="373"/>
         <source>Delete</source>
         <translation>删除</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="373"/>
+        <location filename="../gui/tageditorwidget.ui" line="376"/>
         <source>all tags from the file</source>
         <translation>文件中的所有标签</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="380"/>
+        <location filename="../gui/tageditorwidget.ui" line="383"/>
         <source>Saves all entered values and on success opens the next file</source>
         <translation>保存所有输入的值，并在成功后打开下一个文件</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="383"/>
+        <location filename="../gui/tageditorwidget.ui" line="386"/>
         <source>Open next file</source>
         <translation>打开下一个文件</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="386"/>
+        <location filename="../gui/tageditorwidget.ui" line="389"/>
         <source>and save current before</source>
         <translation>在保存当前状态之前</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="393"/>
+        <location filename="../gui/tageditorwidget.ui" line="396"/>
         <source>Closes the file without saving changes</source>
         <translation>不保存更改直接关闭文件</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="396"/>
+        <location filename="../gui/tageditorwidget.ui" line="399"/>
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="399"/>
+        <location filename="../gui/tageditorwidget.ui" line="402"/>
         <source>the file and discard changings</source>
         <translation>文件及其修改记录</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="420"/>
+        <location filename="../gui/tageditorwidget.ui" line="423"/>
         <source>Keep previous values, but only if both files are in the same directory</source>
         <translation>保留上一文件的值，但仅当两个文件位于同一目录下时才适用</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="428"/>
+        <location filename="../gui/tageditorwidget.ui" line="431"/>
         <source>Keep previous values, regardless where the files are stored</source>
         <translation>保留上一文件的值，无论文件存储在何处</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="440"/>
+        <location filename="../gui/tageditorwidget.ui" line="443"/>
         <source>Manage tags automatically when loading file</source>
         <translation>在加载文件时自动管理标签</translation>
     </message>

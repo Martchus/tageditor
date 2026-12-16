@@ -1820,12 +1820,12 @@ another position would prevent rewriting the entire file</source>
         <translation>&lt;p&gt;フォーム &lt;i&gt;%1&lt;/i&gt; を &lt;i&gt;%2&lt;/i&gt; にリダイレクトしますか?&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="361"/>
+        <location filename="../dbquery/dbquery.cpp" line="362"/>
         <source>Search</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="366"/>
+        <location filename="../dbquery/dbquery.cpp" line="369"/>
         <source>Redirection to: </source>
         <translation>リダイレクト先 : </translation>
     </message>
@@ -1835,12 +1835,12 @@ another position would prevent rewriting the entire file</source>
         <translation>サーバはデータを返しませんでした。</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="381"/>
+        <location filename="../dbquery/dbquery.cpp" line="384"/>
         <source>Aborted by user.</source>
         <translation>ユーザーによって中止されました。</translation>
     </message>
     <message>
-        <location filename="../dbquery/dbquery.cpp" line="406"/>
+        <location filename="../dbquery/dbquery.cpp" line="409"/>
         <source>Internal error: context for cover reply invalid</source>
         <translation>内部エラー : カバー返信のコンテキストが無効です</translation>
     </message>
@@ -2347,7 +2347,7 @@ another position would prevent rewriting the entire file</source>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.ui" line="149"/>
-        <location filename="../gui/picturepreviewselection.cpp" line="799"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="805"/>
         <source>Add</source>
         <translation>追加</translation>
     </message>
@@ -2488,7 +2488,7 @@ another position would prevent rewriting the entire file</source>
     </message>
     <message>
         <location filename="../gui/picturepreviewselection.cpp" line="431"/>
-        <location filename="../gui/picturepreviewselection.cpp" line="581"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="582"/>
         <source>Enter/confirm MIME type</source>
         <translation>MIMEタイプの入力/確認</translation>
     </message>
@@ -2508,7 +2508,7 @@ another position would prevent rewriting the entire file</source>
         <translation>クリップボードから画像を読み込めません。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="857"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="863"/>
         <source>Resize/convert assigned image</source>
         <translation>割り当てられた画像のサイズ変更/変換</translation>
     </message>
@@ -2578,7 +2578,7 @@ another position would prevent rewriting the entire file</source>
         <translation>出力ファイルを開けません。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="808"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="814"/>
         <source>The attached image can&apos;t be found.</source>
         <translation>添付画像が見つかりません。</translation>
     </message>
@@ -2593,67 +2593,67 @@ another position would prevent rewriting the entire file</source>
         <translation>画像は添付されていません。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="582"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="584"/>
         <source>Confirm or enter the MIME type of the selected file. This merely changes the &lt;i&gt;assumed&lt;/i&gt; format. &lt;i&gt;No&lt;/i&gt; image format conversion done.</source>
         <translation>選択したファイルのMIMEタイプを確認または入力してください。これは想定される形式を変更するだけです。画像形式の変換は行われません。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="611"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="617"/>
         <source>JPEG</source>
         <translation>JPEG</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="611"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="617"/>
         <source>PNG</source>
         <translation>PNG</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="612"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="618"/>
         <source>Ignore</source>
         <translation>無視</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="612"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="618"/>
         <source>Keep</source>
         <translation>保持</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="612"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="618"/>
         <source>Keep by expanding</source>
         <translation>拡張して保持</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="627"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="633"/>
         <source>Unable to scale image.</source>
         <translation>画像の拡大縮小ができません。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="797"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="803"/>
         <source>No image (of the selected type) attached.</source>
         <translation>画像(選択した種類)が添付されていません。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="819"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="825"/>
         <source>Unable to display attached image.</source>
         <translation>添付された画像を表示できません。</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="828"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="834"/>
         <source>Change</source>
         <translation>変更</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="843"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="849"/>
         <source>Paste from clipboard as JPEG</source>
         <translation>クリップボードからJPEGとして貼り付け</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="847"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="853"/>
         <source>Paste from clipboard as PNG</source>
         <translation>クリップボードからPNGとして貼り付け</translation>
     </message>
     <message>
-        <location filename="../gui/picturepreviewselection.cpp" line="854"/>
+        <location filename="../gui/picturepreviewselection.cpp" line="860"/>
         <source>Change MIME-type</source>
         <translation>MIME-タイプの変更</translation>
     </message>
@@ -3060,77 +3060,77 @@ Error in line %1: %3</source>
         <translation>現在のプロセスがまだ終了していないため、ファイルを再ロードできません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="956"/>
+        <location filename="../gui/tageditorwidget.cpp" line="957"/>
         <source>File could be parsed correctly.</source>
         <translation>ファイルは正常に解析されました。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="960"/>
+        <location filename="../gui/tageditorwidget.cpp" line="961"/>
         <source>File couldn&apos;t be parsed correctly.</source>
         <translation>ファイルを正しく解析できませんでした。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="969"/>
+        <location filename="../gui/tageditorwidget.cpp" line="970"/>
         <source>There are warnings.</source>
         <translation>警告があります。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="973"/>
+        <location filename="../gui/tageditorwidget.cpp" line="974"/>
         <source>No write access; the file has been opened in read-only mode.</source>
         <translation>書き込みアクセスがありません。ファイルは読み取り専用モードで開かれています。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="976"/>
+        <location filename="../gui/tageditorwidget.cpp" line="977"/>
         <source>File format is not supported (an ID3 tag can be added anyways).</source>
         <translation>ファイル形式はサポートされていません (ID3 タグは追加できます)。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="980"/>
+        <location filename="../gui/tageditorwidget.cpp" line="981"/>
         <source>The file is composed of multiple segments. Dealing with such files has not been tested yet and might be broken.</source>
         <translation>ファイルは複数のセグメントで構成されています。このようなファイルの処理はまだテストされておらず、破損する可能性があります。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="940"/>
+        <location filename="../gui/tageditorwidget.cpp" line="941"/>
         <source>There is no (supported) tag assigned.</source>
         <translation>(サポートされている) タグが割り当てられていません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1019"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1020"/>
         <source>The file %1 has been opened.</source>
         <translation>ファイル %1 が開かれました。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1066"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1067"/>
         <source>Saving tags ...</source>
         <translation>タグを保存しています...</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1039"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1040"/>
         <source>Unable to apply the entered tags to the file because the current process hasn&apos;t finished yet.</source>
         <translation>現在のプロセスがまだ終了していないため、入力したタグをファイルに適用できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1100"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1101"/>
         <source>Do you really want to delete all tags from the file?</source>
         <translation>ファイルからすべてのタグを本当に削除しますか?</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1130"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1132"/>
         <source>Deleting all tags ...</source>
         <translation>すべてのタグを削除しています...</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1091"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1092"/>
         <source>No file has been opened, so no tags can be deleted.</source>
         <translation>ファイルが開かれていないため、タグを削除できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1081"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1082"/>
         <source>Unable to delete all tags from the file because the current process hasn&apos;t been finished yet.</source>
         <translation>現在のプロセスがまだ終了していないため、ファイルからすべてのタグを削除できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1147"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1149"/>
         <source>Unable to start saving process because there an other process hasn&apos;t finished yet.</source>
         <translation>他のプロセスがまだ終了していないため、保存プロセスを開始できません。</translation>
     </message>
@@ -3150,54 +3150,54 @@ Error in line %1: %3</source>
         <translation>ブラウザで開く</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="927"/>
+        <location filename="../gui/tageditorwidget.cpp" line="928"/>
         <source>Opening file - </source>
         <translation>ファイルを開いています - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1049"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1050"/>
         <source>No file has been opened, so tags can not be saved.</source>
         <translation>ファイルが開かれていないため、タグを保存できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1095"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1096"/>
         <source>The selected file has no tag (at least no supported), so there is nothing to delete.</source>
         <translation>選択したファイルにはタグがありません (少なくともサポートされていません)。そのため、削除するものはありません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1109"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1111"/>
         <source>Don&apos;t show this message again</source>
         <translation>このメッセージを再度表示しない</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1119"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1121"/>
         <source>Deletion aborted.</source>
         <translation>削除は中止されました。</translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1275"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1277"/>
         <source>Saving has been canceled and there is/are %1 warning(s) </source>
         <translation>
             <numerusform>保存がキャンセルされました。警告が %1 件あります </numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1278"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1280"/>
         <source>Saving has been canceled and there is/are %1 warning(s).</source>
         <translation>
             <numerusform>保存がキャンセルされました。警告が %1 件あります </numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1286"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1288"/>
         <source>The tags have been saved, but there is/are %1 warning(s) </source>
         <translation>
             <numerusform>タグは保存されましたが、%1 個の警告があります </numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1276"/>
-        <location filename="../gui/tageditorwidget.cpp" line="1287"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1278"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1289"/>
         <source>and %1 error(s).</source>
         <translation>
             <numerusform>および %1 個のエラー。</numerusform>
@@ -3235,7 +3235,7 @@ Error in line %1: %3</source>
     </message>
     <message>
         <location filename="../gui/tageditorwidget.cpp" line="876"/>
-        <location filename="../gui/tageditorwidget.cpp" line="1216"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1218"/>
         <source>unknown error</source>
         <translation>不明なエラー</translation>
     </message>
@@ -3250,161 +3250,161 @@ Error in line %1: %3</source>
         <translation>IO エラーが発生したため、ファイルを開けませんでした : %1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="929"/>
+        <location filename="../gui/tageditorwidget.cpp" line="930"/>
         <source>Tried to open file: </source>
         <translation>ファイルを開こうとしました : </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="965"/>
+        <location filename="../gui/tageditorwidget.cpp" line="966"/>
         <source>Errors occurred.</source>
         <translation>エラーが発生しました。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1280"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1282"/>
         <source>Saving tags has been canceled.</source>
         <translation>タグの保存はキャンセルされました。</translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/tageditorwidget.cpp" line="1289"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1291"/>
         <source>The tags have been saved, but there is/are %1 warning(s).</source>
         <translation>
             <numerusform>タグは保存されましたが、%1 個の警告があります。</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1294"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1296"/>
         <source>The tags have been saved.</source>
         <translation>タグが保存されました。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1313"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1315"/>
         <source>The tags could not be saved. Check out the info box for details.</source>
         <translation>タグを保存できませんでした。詳細は情報ボックスをご覧ください。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1319"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1322"/>
         <source>Saving file - </source>
         <translation>ファイルを保存しています - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1321"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1324"/>
         <source>Tried to save file: </source>
         <translation>ファイルを保存しようとしました : </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1340"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1343"/>
         <source>Automatic tag management</source>
         <translation>自動タグ管理</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1341"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1344"/>
         <source>The container format of the selected file is not supported. The file can be treated as MP3 file (an ID3 tag according to the settings will be created). This might break the file. Do you want to continue?</source>
         <translation>選択したファイルのコンテナ形式はサポートされていません。ファイルはMP3ファイルとして扱うことができます (設定に応じたID3タグが作成されます)。これによりファイルが破損する可能性があります。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1344"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1348"/>
         <source>Treat file as MP3 file</source>
         <translation>ファイルをMP3ファイルとして扱う</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1365"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1369"/>
         <source>The currently opened file changed on the disk.</source>
         <translation>現在開いているファイルがディスク上で変更されました。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1378"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1382"/>
         <source>Unable to close the file because the current process hasn&apos;t been finished yet.</source>
         <translation>現在のプロセスがまだ終了していないため、ファイルを閉じることができません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1390"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1395"/>
         <source>Closing file - </source>
         <translation>ファイルを閉じています - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1391"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1396"/>
         <source>Unable to close file: %1</source>
         <translation>ファイルを閉じることができません : %1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1392"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1397"/>
         <source>Tried to close file: </source>
         <translation>ファイルを閉じようとしました : </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1399"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1404"/>
         <source>The file has been closed.</source>
         <translation>ファイルは閉じられました。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1406"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1411"/>
         <source>Unable to rename the file because the current process hasn&apos;t been finished yet.</source>
         <translation>現在のプロセスがまだ終了していないため、ファイルの名前を変更できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1412"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1417"/>
         <source>Renaming file - </source>
         <translation>ファイル名を変更しています - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1413"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1418"/>
         <source>New file name:</source>
         <translation>新しいファイル名 :</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1448"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1454"/>
         <source>Unable to rename file: %1</source>
         <translation>ファイルの名前を変更できません : %1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1449"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1455"/>
         <source>Tried to rename file: </source>
         <translation>ファイルの名前を変更しようとしました : </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1456"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1462"/>
         <source>The file has been renamed.</source>
         <translation>ファイルの名前が変更されました。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1463"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1469"/>
         <source>Unable to save file information because the current process hasn&apos;t been finished yet.</source>
         <translation>現在のプロセスがまだ終了していないため、ファイル情報を保存できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1467"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1473"/>
         <source>No file is opened.</source>
         <translation>ファイルが開かれていません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1472"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1478"/>
         <source>No file information available.</source>
         <translation>ファイル情報がありません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1481"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1487"/>
         <source>Unable to open file &quot;%1&quot;.</source>
         <translation>ファイル &quot;%1&quot; を開けません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1489"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1495"/>
         <source>Unable to write to file &quot;%1&quot;.
 %2</source>
         <translation>ファイル &quot;%1&quot; に書き込めません。
 %2</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1504"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1510"/>
         <source>Save file information - </source>
         <translation>ファイル情報を保存 - </translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1506"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1512"/>
         <source>Unable to open file.</source>
         <translation>ファイルを開けません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="412"/>
+        <location filename="../gui/tageditorwidget.ui" line="415"/>
         <location filename="../gui/tageditorwidget.cpp" line="623"/>
         <source>Clear previous values</source>
         <translation>以前の値を消去</translation>
@@ -3415,52 +3415,52 @@ Error in line %1: %3</source>
         <translation>以前の値を同じディレクトリに保存</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1606"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1612"/>
         <source>A tag (with the selected target) already exists.</source>
         <translation>タグ (選択したターゲットを含む) は既に存在します。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1602"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1608"/>
         <source>The tag can not be created.</source>
         <translation>タグを作成できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1633"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1639"/>
         <source>Unable to remove the tag because no file is opened.</source>
         <translation>ファイルが開かれていないため、タグを削除できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1629"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1635"/>
         <source>Unable to remove the tag because the current process hasn&apos;t been finished yet.</source>
         <translation>現在のプロセスがまだ終了していないため、タグを削除できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1314"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1316"/>
         <source>The tags could not be saved because an IO error occurred: %1</source>
         <translation>IO エラーが発生したため、タグを保存できませんでした : %1</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1592"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1598"/>
         <source>Unable to add a tag because the current process hasn&apos;t been finished yet.</source>
         <translation>現在のプロセスがまだ完了していないため、タグを追加できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1596"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1602"/>
         <source>Unable to add a tag because no file is opened.</source>
         <translation>ファイルが開かれていないため、タグを追加できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1697"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1703"/>
         <source>Unable to change the target because no file is opened.</source>
         <translation>ファイルが開かれていないため、ターゲットを変更できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1701"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1707"/>
         <source>Can not change the target of the selected tag because the tag does not support targets.</source>
         <translation>タグはターゲットをサポートしていないため、選択したタグのターゲットを変更できません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.cpp" line="1693"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1699"/>
         <source>Unable to change the target because the current process hasn&apos;t been finished yet.</source>
         <translation>現在のプロセスがまだ終了していないため、ターゲットを変更できません。</translation>
     </message>
@@ -3470,17 +3470,17 @@ Error in line %1: %3</source>
         <translation>ファイルが選択されていません</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="46"/>
+        <location filename="../gui/tageditorwidget.ui" line="49"/>
         <source>Rename file</source>
         <translation>ファイル名を変更</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="88"/>
+        <location filename="../gui/tageditorwidget.ui" line="91"/>
         <source>Document title</source>
         <translation>ドキュメントのタイトル</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="153"/>
+        <location filename="../gui/tageditorwidget.ui" line="156"/>
         <source>Let you choose whether the values of the
 previously opened file should be cleared when
 opening the next file.
@@ -3493,13 +3493,13 @@ tagging multiple files of the same album.</source>
 ファイルにタグを付けるときに役立つ場合があります。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="160"/>
+        <location filename="../gui/tageditorwidget.ui" line="163"/>
         <location filename="../gui/tageditorwidget.cpp" line="629"/>
         <source>Keep previous values</source>
         <translation>以前の値を保持</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="173"/>
+        <location filename="../gui/tageditorwidget.ui" line="176"/>
         <source>Let you enable or disable the automatic
 creation or removal of tags (according to
 the settings) when loading a file.
@@ -3512,12 +3512,12 @@ You can also create or remove tags manually.</source>
 タグを手動で作成または削除することもできます。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="180"/>
+        <location filename="../gui/tageditorwidget.ui" line="183"/>
         <source>Tag management</source>
         <translation>タグ管理</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="193"/>
+        <location filename="../gui/tageditorwidget.ui" line="196"/>
         <source>Restores the original values read from
 the file reverting all unsaved changings.
 Only affects the currently shown tag
@@ -3530,105 +3530,105 @@ and none of the actions under
 には影響しません。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="200"/>
+        <location filename="../gui/tageditorwidget.ui" line="203"/>
         <source>Restore</source>
         <translation>復元</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="223"/>
+        <location filename="../gui/tageditorwidget.ui" line="226"/>
         <source>Clears all values. Only affects the
 currently shown tag.</source>
         <translation>すべての値をクリアします。現在表示されている
 タグにのみ影響します。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="227"/>
+        <location filename="../gui/tageditorwidget.ui" line="230"/>
         <source>Clear</source>
         <translation>消去</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="320"/>
+        <location filename="../gui/tageditorwidget.ui" line="323"/>
         <source>Aborts the saving process. The tageditor will try to restore the original file from the backup.</source>
         <translation>保存プロセスを中止します。タグエディターはバックアップから元のファイルを復元しようとします。</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="323"/>
-        <location filename="../gui/tageditorwidget.cpp" line="1345"/>
+        <location filename="../gui/tageditorwidget.ui" line="326"/>
+        <location filename="../gui/tageditorwidget.cpp" line="1349"/>
         <source>Abort</source>
         <translation>中止</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="354"/>
+        <location filename="../gui/tageditorwidget.ui" line="357"/>
         <source>Saves all entered values and reparses the file to verify</source>
         <translation>入力された値をすべて保存し、ファイルを再解析して検証します</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="357"/>
+        <location filename="../gui/tageditorwidget.ui" line="360"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="360"/>
+        <location filename="../gui/tageditorwidget.ui" line="363"/>
         <source>all entered values</source>
         <translation>入力されたすべての値</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="367"/>
+        <location filename="../gui/tageditorwidget.ui" line="370"/>
         <source>Deletes all tags from the file and reparses the file to verify</source>
         <translation>ファイルからすべてのタグを削除し、ファイルを再解析して検証します</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="370"/>
+        <location filename="../gui/tageditorwidget.ui" line="373"/>
         <source>Delete</source>
         <translation>削除</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="373"/>
+        <location filename="../gui/tageditorwidget.ui" line="376"/>
         <source>all tags from the file</source>
         <translation>ファイルのすべてのタグ</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="380"/>
+        <location filename="../gui/tageditorwidget.ui" line="383"/>
         <source>Saves all entered values and on success opens the next file</source>
         <translation>入力した値をすべて保存し、成功した場合は次のファイルを開きます</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="383"/>
+        <location filename="../gui/tageditorwidget.ui" line="386"/>
         <source>Open next file</source>
         <translation>次のファイルを開く</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="386"/>
+        <location filename="../gui/tageditorwidget.ui" line="389"/>
         <source>and save current before</source>
         <translation>の前に現在を保存する</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="393"/>
+        <location filename="../gui/tageditorwidget.ui" line="396"/>
         <source>Closes the file without saving changes</source>
         <translation>変更を保存せずにファイルを閉じます</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="396"/>
+        <location filename="../gui/tageditorwidget.ui" line="399"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="399"/>
+        <location filename="../gui/tageditorwidget.ui" line="402"/>
         <source>the file and discard changings</source>
         <translation>変更を破棄して閉じる</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="420"/>
+        <location filename="../gui/tageditorwidget.ui" line="423"/>
         <source>Keep previous values, but only if both files are in the same directory</source>
         <translation>両方のファイルが同じディレクトリにある場合にのみ、以前の値を保持する</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="428"/>
+        <location filename="../gui/tageditorwidget.ui" line="431"/>
         <source>Keep previous values, regardless where the files are stored</source>
         <translation>ファイルがどこに保存されているかに関係なく、以前の値を保持する</translation>
     </message>
     <message>
-        <location filename="../gui/tageditorwidget.ui" line="440"/>
+        <location filename="../gui/tageditorwidget.ui" line="443"/>
         <source>Manage tags automatically when loading file</source>
         <translation>ファイルを読み込むときにタグを自動的に管理する</translation>
     </message>
