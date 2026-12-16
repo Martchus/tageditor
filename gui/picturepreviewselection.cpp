@@ -577,14 +577,20 @@ void PicturePreviewSelection::changeMimeTypeOfSelected()
     assert(m_currentTypeIndex < m_values.size());
     auto &selectedCover = m_values[m_currentTypeIndex];
     auto mimeType = QString::fromUtf8(selectedCover.mimeType().data());
-    bool ok;
-    mimeType = QInputDialog::getText(this, tr("Enter/confirm MIME type"),
+    auto dlg = QInputDialog(this);
+    dlg.setInputMode(QInputDialog::TextInput);
+    dlg.setWindowTitle(tr("Enter/confirm MIME type"));
+    dlg.setLabelText(
         tr("Confirm or enter the MIME type of the selected file. This merely changes the <i>assumed</i> format. <i>No</i> image format conversion "
-           "done."),
-        QLineEdit::Normal, mimeType, &ok);
-    if (!ok) {
+           "done."));
+    dlg.setTextValue(mimeType);
+    if (auto *const label = dlg.findChild<QLabel *>()) {
+        label->setTextFormat(Qt::RichText);
+    }
+    if (dlg.exec() != QDialog::Accepted) {
         return;
     }
+    mimeType = dlg.textValue();
     selectedCover.setMimeType(mimeType.toUtf8().data());
     updateSizeAndMimeType(m_currentFileSize, m_currentResolution, mimeType);
 }

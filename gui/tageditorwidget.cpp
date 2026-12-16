@@ -923,6 +923,7 @@ void TagEditorWidget::showFile(char result, const QString &ioError)
         static const QString statusMsg(tr("The file could not be opened because an IO error occurred: %1"));
         auto msgBox = new QMessageBox(this);
         msgBox->setIcon(QMessageBox::Critical);
+        msgBox->setTextFormat(Qt::PlainText);
         msgBox->setAttribute(Qt::WA_DeleteOnClose, true);
         msgBox->setWindowTitle(tr("Opening file - ") + QCoreApplication::applicationName());
         msgBox->setText(statusMsg.arg(ioError));
@@ -1101,6 +1102,7 @@ bool TagEditorWidget::deleteAllTagsAndSave()
 
         QMessageBox msgBox(this);
         msgBox.setText(m_ui->makingNotificationWidget->text());
+        msgBox.setTextFormat(Qt::PlainText);
         msgBox.setIcon(QMessageBox::Warning);
         msgBox.setStandardButtons(QMessageBox::Yes | QMessageBox::No);
         msgBox.setDefaultButton(QMessageBox::No);
@@ -1315,6 +1317,7 @@ void TagEditorWidget::showSavingResult(QString ioError, bool processingError, bo
         const auto errorMsg = !ioError.isEmpty() ? ioErrorMsg.arg(ioError) : processingErrorMsg;
         auto msgBox = new QMessageBox(this);
         msgBox->setIcon(QMessageBox::Critical);
+        msgBox->setTextFormat(Qt::PlainText);
         msgBox->setAttribute(Qt::WA_DeleteOnClose, true);
         msgBox->setWindowTitle(tr("Saving file - ") + QCoreApplication::applicationName());
         msgBox->setText(errorMsg);
@@ -1340,6 +1343,7 @@ bool TagEditorWidget::confirmCreationOfId3TagForUnsupportedFile()
     msgBox.setWindowTitle(tr("Automatic tag management"));
     msgBox.setText(tr("The container format of the selected file is not supported. The file can be treated as MP3 file (an ID3 tag according to the "
                       "settings will be created). This might break the file. Do you want to continue?"));
+    msgBox.setTextFormat(Qt::PlainText);
     msgBox.setIcon(QMessageBox::Warning);
     msgBox.addButton(tr("Treat file as MP3 file"), QMessageBox::AcceptRole);
     msgBox.addButton(tr("Abort"), QMessageBox::RejectRole);
@@ -1386,6 +1390,7 @@ void TagEditorWidget::closeFile()
     } catch (const std::ios_base::failure &e) {
         auto msgBox = new QMessageBox(this);
         msgBox->setIcon(QMessageBox::Critical);
+        msgBox->setTextFormat(Qt::PlainText);
         msgBox->setAttribute(Qt::WA_DeleteOnClose, true);
         msgBox->setWindowTitle(tr("Closing file - ") + QCoreApplication::applicationName());
         msgBox->setText(errorMsg = tr("Unable to close file: %1").arg(e.what()));
@@ -1443,6 +1448,7 @@ void TagEditorWidget::renameFile()
     } catch (const std::runtime_error &e) {
         auto msgBox = new QMessageBox(this);
         msgBox->setIcon(QMessageBox::Critical);
+        msgBox->setTextFormat(Qt::PlainText);
         msgBox->setAttribute(Qt::WA_DeleteOnClose, true);
         msgBox->setWindowTitle(windowTitle);
         msgBox->setText(errorMsg = tr("Unable to rename file: %1").arg(e.what()));

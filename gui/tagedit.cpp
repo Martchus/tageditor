@@ -355,12 +355,15 @@ void TagEdit::setupUi()
             connect(edit, &TagFieldEdit::returnPressed, this, &TagEdit::returnPressed);
             switch (field) {
             case KnownField::Cover:
-            case KnownField::Lyrics:
+            case KnownField::Lyrics: {
                 // editing widgets for these fields are added at the right side (m_layoutRight)
-                m_layoutRight->insertWidget(rowRight * 2, new QLabel(item.label(), this));
+                auto *const fieldLabel = new QLabel(item.label(), this);
+                fieldLabel->setTextFormat(Qt::PlainText);
+                m_layoutRight->insertWidget(rowRight * 2, fieldLabel);
                 edit->setContentsMargins(10, 0, 0, 0);
                 m_layoutRight->insertWidget(rowRight * 2 + 1, edit);
                 break;
+            }
             default:
                 // editing widgets for the other fields are added at the left side (m_layoutLeft)
                 m_layoutLeft->insertRow(rowLeft, item.label(), edit);

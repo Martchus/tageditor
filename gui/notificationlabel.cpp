@@ -104,6 +104,7 @@ void NotificationLabel::showMessageBox() const
     QMessageBox msgbox;
     msgbox.setWindowTitle((m_context.isEmpty() ? tr("Notifications") : m_context) % QStringLiteral(" - ") % QCoreApplication::applicationName());
     msgbox.setIconPixmap(m_mainPixmap);
+    msgbox.setTextFormat(Qt::PlainText);
     msgbox.setText(m_text);
     msgbox.exec();
 }

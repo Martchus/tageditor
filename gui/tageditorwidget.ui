@@ -25,6 +25,9 @@
        <property name="text">
         <string>No file selected</string>
        </property>
+       <property name="textFormat">
+        <enum>Qt::PlainText</enum>
+       </property>
       </widget>
      </item>
      <item>

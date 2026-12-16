@@ -357,8 +357,11 @@ QNetworkReply *HttpResultsModel::evaluateReplyResults(QNetworkReply *reply, QByt
     const auto newUrl = reply->url().resolved(redirectionTarget.toUrl());
     // -> ask user whether to follow redirection unless alwaysFollowRedirection is true
     if (!alwaysFollowRedirection) {
-        const auto message = tr("<p>Do you want to redirect form <i>%1</i> to <i>%2</i>?</p>").arg(reply->url().toString(), newUrl.toString());
-        alwaysFollowRedirection = QMessageBox::question(nullptr, tr("Search"), message, QMessageBox::Yes | QMessageBox::No) == QMessageBox::Yes;
+        const auto message = tr("<p>Do you want to redirect form <i>%1</i> to <i>%2</i>?</p>")
+                                 .arg(reply->url().toString().toHtmlEscaped(), newUrl.toString().toHtmlEscaped());
+        auto msgBox = QMessageBox(QMessageBox::Question, tr("Search"), message, QMessageBox::Yes | QMessageBox::No);
+        msgBox.setTextFormat(Qt::RichText);
+        alwaysFollowRedirection = msgBox.exec() == QMessageBox::Yes;
     }
     if (alwaysFollowRedirection) {
         return networkAccessManager().get(QNetworkRequest(newUrl));

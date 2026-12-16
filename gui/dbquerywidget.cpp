@@ -726,7 +726,7 @@ void DbQueryWidget::showLyrics(const QString &data)
     layout.setContentsMargins(0, 0, 0, 0);
     QTextBrowser textBrowser;
     layout.addWidget(&textBrowser);
-    textBrowser.setText(data);
+    textBrowser.setPlainText(data);
     dlg.setLayout(&layout);
     dlg.resize(400, 400);
     dlg.exec();
